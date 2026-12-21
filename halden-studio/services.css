@@ -1,0 +1,469 @@
+/* ══════════════════════════════════════════════════════════════
+   HALDEN STUDIO — Services page additions
+   Loaded only on services.html. Contains only new rules; reuses
+   every token, component, and behaviour from styles.css.
+   ══════════════════════════════════════════════════════════════ */
+
+/* ══════════════════════════════════════════════════════════════
+   SECTION 01 — PAGE HERO
+   Mirrors the About page hero pattern (content left, image right)
+   for consistency, with CTA buttons appended.
+   ══════════════════════════════════════════════════════════════ */
+.page-hero {
+  padding-top: calc(var(--nav-h) + clamp(3rem, 6vw, 6rem));
+  padding-bottom: clamp(4rem, 7vw, 7rem);
+}
+.page-hero__grid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: clamp(2.5rem, 5vw, 4rem);
+}
+.page-hero__title {
+  font-family: var(--ff-serif);
+  font-weight: 400;
+  font-size: clamp(2.4rem, 4.5vw + 0.75rem, 5rem);
+  line-height: 1;
+  letter-spacing: -0.02em;
+  color: var(--ivory);
+  margin: 0 0 1.75rem;
+  max-width: 15ch;
+  text-wrap: balance;
+}
+.page-hero__lead {
+  font-size: clamp(1rem, 1vw + 0.7rem, 1.15rem);
+  line-height: 1.6;
+  color: var(--ivory-dim);
+  max-width: 46ch;
+  margin: 0 0 2rem;
+}
+.page-hero__cta {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.85rem;
+}
+.page-hero__media {
+  aspect-ratio: 4 / 3;
+  overflow: hidden;
+  background: var(--graphite);
+  border-radius: 2px;
+}
+.page-hero__media img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform 1.6s var(--ease-out);
+}
+.page-hero__media:hover img { transform: scale(1.04); }
+
+@media (min-width: 960px) {
+  .page-hero__grid {
+    grid-template-columns: 7fr 5fr;
+    align-items: center;
+    gap: clamp(3rem, 5vw, 5rem);
+  }
+  .page-hero__media { aspect-ratio: 4 / 5; }
+}
+
+/* ══════════════════════════════════════════════════════════════
+   Section-head__note — shared helper (also exists in about.css,
+   defined here so services.css is self-contained)
+   ══════════════════════════════════════════════════════════════ */
+.section-head__note {
+  font-size: 0.95rem;
+  line-height: 1.6;
+  color: var(--graphite);
+  opacity: 0.72;
+  max-width: 46ch;
+  margin: 0;
+}
+.section-head__note strong { font-weight: 500; color: var(--emerald); }
+
+/* ══════════════════════════════════════════════════════════════
+   SECTION 02 — SERVICES OVERVIEW
+   Editorial index. Each row is a large clickable link.
+   ══════════════════════════════════════════════════════════════ */
+.overview {
+  border-top: 1px solid var(--graphite-line);
+  margin-top: clamp(2rem, 4vw, 3rem);
+}
+.overview__item {
+  display: grid;
+  grid-template-columns: auto 1fr auto;
+  gap: 1.5rem 2rem;
+  align-items: center;
+  padding: 1.75rem 0;
+  border-bottom: 1px solid var(--graphite-line);
+  transition: padding-left .35s var(--ease-out), border-color .35s var(--ease-out);
+}
+.overview__item:hover {
+  padding-left: 0.75rem;
+  border-bottom-color: var(--emerald);
+}
+.overview__num {
+  font-family: var(--ff-mono);
+  font-size: 0.78rem;
+  letter-spacing: 0.14em;
+  color: var(--emerald);
+  white-space: nowrap;
+}
+.overview__title {
+  font-family: var(--ff-serif);
+  font-weight: 400;
+  font-size: clamp(1.4rem, 2vw + 0.4rem, 2rem);
+  line-height: 1.15;
+  color: var(--graphite);
+  margin: 0 0 0.4rem;
+  transition: color .35s var(--ease-out);
+}
+.overview__item:hover .overview__title { color: var(--emerald); }
+.overview__desc {
+  font-size: 0.96rem;
+  line-height: 1.55;
+  color: var(--graphite);
+  opacity: 0.78;
+  margin: 0;
+}
+.overview__arrow {
+  font-family: var(--ff-mono);
+  font-size: 1.1rem;
+  color: var(--emerald);
+  transition: transform .35s var(--ease-out);
+}
+.overview__item:hover .overview__arrow { transform: translateX(6px); }
+
+@media (max-width: 719px) {
+  .overview__item {
+    grid-template-columns: 1fr auto;
+    grid-template-areas:
+      "num arrow"
+      "body body";
+    gap: 0.75rem 1rem;
+    align-items: start;
+    padding: 1.5rem 0;
+  }
+  .overview__num { grid-area: num; }
+  .overview__body { grid-area: body; }
+  .overview__arrow { grid-area: arrow; align-self: start; }
+}
+
+/* ══════════════════════════════════════════════════════════════
+   SECTIONS 03–07 — SERVICE DETAIL BLOCKS
+   Shared structure with layout modifiers. Each section uses a
+   different grid ratio to give the service its own character.
+   ══════════════════════════════════════════════════════════════ */
+.service-section__grid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: clamp(2.5rem, 5vw, 4rem);
+}
+.service-section__content { grid-area: content; }
+.service-section__media   { grid-area: image; }
+
+.service-section__title {
+  font-family: var(--ff-serif);
+  font-weight: 400;
+  font-size: clamp(2rem, 3.5vw + 0.5rem, 3.4rem);
+  line-height: 1.05;
+  letter-spacing: -0.015em;
+  color: var(--ivory);
+  margin: 0 0 1.25rem;
+  max-width: 20ch;
+  text-wrap: balance;
+}
+.section--light .service-section__title { color: var(--graphite); }
+
+.service-section__desc {
+  font-size: 1.02rem;
+  line-height: 1.65;
+  color: var(--ivory-dim);
+  margin: 0 0 2rem;
+  max-width: 54ch;
+}
+.section--light .service-section__desc {
+  color: var(--graphite);
+  opacity: 0.82;
+}
+
+.service-section__block {
+  margin-bottom: 2rem;
+}
+.service-section__block-title {
+  font-family: var(--ff-mono);
+  font-size: 0.7rem;
+  font-weight: 500;
+  letter-spacing: 0.18em;
+  text-transform: uppercase;
+  color: var(--champagne);
+  margin: 0 0 1.25rem;
+}
+.section--light .service-section__block-title { color: var(--emerald); }
+
+.service-section__media {
+  overflow: hidden;
+  border-radius: 2px;
+  background: var(--graphite);
+  aspect-ratio: 4 / 5;
+}
+.service-section__media img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform 1.4s var(--ease-out);
+}
+.service-section__media:hover img { transform: scale(1.04); }
+
+/* Capabilities list — clean two-column on desktop */
+.service-capabilities {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 0.7rem 2rem;
+}
+.service-capabilities li {
+  position: relative;
+  padding-left: 1.25rem;
+  font-size: 0.95rem;
+  line-height: 1.5;
+  color: var(--ivory-dim);
+}
+.section--light .service-capabilities li { color: var(--graphite); opacity: 0.86; }
+.service-capabilities li::before {
+  content: "";
+  position: absolute;
+  left: 0;
+  top: 0.7em;
+  width: 12px;
+  height: 1px;
+  background: var(--champagne);
+}
+.section--light .service-capabilities li::before { background: var(--emerald); }
+
+/* Business value callout */
+.service-value {
+  padding: 1.25rem 1.5rem;
+  margin-bottom: 2rem;
+  border-left: 2px solid var(--champagne);
+  background: rgba(233, 229, 218, 0.04);
+  max-width: 54ch;
+}
+.section--light .service-value {
+  border-left-color: var(--emerald);
+  background: rgba(31, 73, 57, 0.04);
+}
+.service-value__label {
+  font-family: var(--ff-mono);
+  font-size: 0.66rem;
+  font-weight: 500;
+  letter-spacing: 0.16em;
+  text-transform: uppercase;
+  color: var(--champagne);
+  margin: 0 0 0.5rem;
+}
+.section--light .service-value__label { color: var(--emerald); }
+.service-value__text {
+  font-size: 0.95rem;
+  line-height: 1.55;
+  color: var(--ivory);
+  margin: 0;
+}
+.section--light .service-value__text { color: var(--graphite); opacity: 0.86; }
+
+/* Layout modifiers — five distinct patterns */
+@media (min-width: 960px) {
+  .service-section__grid--balanced-content {
+    grid-template-columns: 6fr 6fr;
+    grid-template-areas: "content image";
+    align-items: start;
+  }
+  .service-section__grid--image-large-left {
+    grid-template-columns: 7fr 5fr;
+    grid-template-areas: "image content";
+    align-items: start;
+  }
+  .service-section__grid--image-large-right {
+    grid-template-columns: 5fr 7fr;
+    grid-template-areas: "content image";
+    align-items: start;
+  }
+  .service-section__grid--balanced-image {
+    grid-template-columns: 6fr 6fr;
+    grid-template-areas: "image content";
+    align-items: start;
+  }
+  .service-section__grid--content-large-left {
+    grid-template-columns: 7fr 5fr;
+    grid-template-areas: "content image";
+    align-items: start;
+  }
+}
+
+/* Capabilities go two-up from tablet onwards */
+@media (min-width: 720px) {
+  .service-capabilities {
+    grid-template-columns: 1fr 1fr;
+  }
+}
+
+/* ══════════════════════════════════════════════════════════════
+   SECTION 08 — HOW TO CHOOSE
+   Three starting points as clean bordered columns.
+   ══════════════════════════════════════════════════════════════ */
+.choose {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 2rem;
+  margin-top: clamp(2rem, 4vw, 3rem);
+}
+.choose__item {
+  display: flex;
+  flex-direction: column;
+  gap: 0.75rem;
+  padding: 1.75rem 0 0;
+  border-top: 1px solid var(--graphite-line);
+  transition: border-color .35s var(--ease-out);
+}
+.choose__item:hover { border-top-color: var(--emerald); }
+
+.choose__label {
+  font-family: var(--ff-mono);
+  font-size: 0.68rem;
+  font-weight: 500;
+  letter-spacing: 0.16em;
+  text-transform: uppercase;
+  color: var(--emerald);
+}
+.choose__title {
+  font-family: var(--ff-serif);
+  font-weight: 400;
+  font-size: clamp(1.35rem, 1.5vw + 0.5rem, 1.75rem);
+  line-height: 1.15;
+  color: var(--graphite);
+  margin: 0;
+  transition: color .35s var(--ease-out);
+}
+.choose__item:hover .choose__title { color: var(--emerald); }
+.choose__desc {
+  font-size: 0.95rem;
+  line-height: 1.55;
+  color: var(--graphite);
+  opacity: 0.78;
+  margin: 0;
+}
+.choose__arrow {
+  font-family: var(--ff-mono);
+  font-size: 1rem;
+  color: var(--emerald);
+  margin-top: 0.5rem;
+  transition: transform .35s var(--ease-out);
+}
+.choose__item:hover .choose__arrow { transform: translateX(6px); }
+
+.choose__cta {
+  margin-top: clamp(3rem, 6vw, 5rem);
+  padding-top: clamp(2rem, 4vw, 3rem);
+  border-top: 1px solid var(--graphite-line);
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1.5rem;
+}
+.choose__cta-text {
+  font-size: 0.98rem;
+  line-height: 1.55;
+  color: var(--graphite);
+  opacity: 0.82;
+  max-width: 46ch;
+  margin: 0;
+}
+
+@media (min-width: 720px) {
+  .choose {
+    grid-template-columns: repeat(3, 1fr);
+    gap: 2.5rem;
+  }
+}
+
+/* ══════════════════════════════════════════════════════════════
+   SECTION 09 — WORKING PRINCIPLES (six-item variant)
+   Reuses .principles from styles.css. Overridden grid columns
+   for the 6-item layout: 3 across on desktop (2 rows of 3).
+   ══════════════════════════════════════════════════════════════ */
+.principles--six {
+  /* Inherits base single-column mobile layout */
+}
+@media (min-width: 720px) {
+  .principles--six { grid-template-columns: repeat(2, 1fr); }
+}
+@media (min-width: 960px) {
+  .principles--six { grid-template-columns: repeat(3, 1fr); }
+}
+
+/* Light variant of principle, for use on dark sections.
+   Mirrors the "philosophy" treatment from the About page. */
+.principle--light {
+  border-top-color: var(--forest-line);
+}
+.principle--light .principle__num { color: var(--champagne); }
+.principle--light .principle__title { color: var(--ivory); }
+.principle--light .principle__desc { color: var(--ivory-dim); opacity: 1; }
+
+/* ══════════════════════════════════════════════════════════════
+   SECTION 10 — FAQ ACCORDION
+   Uses <details> / <summary> for native keyboard accessibility.
+   Styled for the light section.
+   ══════════════════════════════════════════════════════════════ */
+.faq {
+  border-top: 1px solid var(--graphite-line);
+  max-width: 900px;
+  margin-top: clamp(2rem, 4vw, 3rem);
+}
+.faq details {
+  border-bottom: 1px solid var(--graphite-line);
+}
+.faq summary {
+  cursor: pointer;
+  list-style: none;
+  display: flex;
+  justify-content: space-between;
+  align-items: baseline;
+  gap: 1.5rem;
+  padding: 1.5rem 0;
+  font-family: var(--ff-serif);
+  font-size: clamp(1.15rem, 1.3vw + 0.5rem, 1.5rem);
+  font-weight: 400;
+  line-height: 1.3;
+  color: var(--graphite);
+  transition: color .3s var(--ease-out);
+}
+.faq summary::-webkit-details-marker { display: none; }
+.faq summary::marker { content: ""; }
+.faq summary:hover { color: var(--emerald); }
+.faq details[open] summary { color: var(--emerald); }
+
+.faq summary::after {
+  content: "+";
+  font-family: var(--ff-mono);
+  font-size: 1.3rem;
+  font-weight: 400;
+  color: var(--emerald);
+  flex-shrink: 0;
+  line-height: 1;
+  transition: transform .4s var(--ease-out);
+}
+.faq details[open] summary::after {
+  content: "−";
+}
+
+.faq__answer {
+  padding: 0 0 1.75rem;
+  max-width: 62ch;
+  font-size: 0.97rem;
+  line-height: 1.65;
+  color: var(--graphite);
+  opacity: 0.82;
+  margin: 0;
+}
+
+/* ══════════════════════════════════════════════════════════════
+   Reduced motion — inherited from styles.css
+   ══════════════════════════════════════════════════════════════ */

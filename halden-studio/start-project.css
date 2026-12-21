@@ -1,0 +1,552 @@
+/* ══════════════════════════════════════════════════════════════
+   HALDEN STUDIO — Start a Project page
+   Loaded only on start-project.html. Reuses every token from
+   styles.css. Local additions for form-specific colors.
+   ══════════════════════════════════════════════════════════════ */
+
+:root {
+  /* Functional additions — error state indication only */
+  --error: #B84A36;
+  --error-soft: rgba(184, 74, 54, 0.08);
+  --error-border: rgba(184, 74, 54, 0.4);
+  --success-bg: rgba(31, 73, 57, 0.06);
+  --success-border: rgba(31, 73, 57, 0.35);
+}
+
+/* ══════════════════════════════════════════════════════════════
+   Page hero (identical to prior secondary pages)
+   ══════════════════════════════════════════════════════════════ */
+.page-hero {
+  padding-top: calc(var(--nav-h) + clamp(3rem, 6vw, 6rem));
+  padding-bottom: clamp(4rem, 7vw, 7rem);
+}
+.page-hero__grid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: clamp(2.5rem, 5vw, 4rem);
+}
+.page-hero__title {
+  font-family: var(--ff-serif);
+  font-weight: 400;
+  font-size: clamp(2.4rem, 4.5vw + 0.75rem, 5rem);
+  line-height: 1;
+  letter-spacing: -0.02em;
+  color: var(--ivory);
+  margin: 0 0 1.75rem;
+  max-width: 15ch;
+  text-wrap: balance;
+}
+.page-hero__lead {
+  font-size: clamp(1rem, 1vw + 0.7rem, 1.15rem);
+  line-height: 1.6;
+  color: var(--ivory-dim);
+  max-width: 48ch;
+  margin: 0;
+}
+.page-hero__media {
+  aspect-ratio: 4 / 3;
+  overflow: hidden;
+  background: var(--graphite);
+  border-radius: 2px;
+}
+.page-hero__media img {
+  width: 100%; height: 100%;
+  object-fit: cover;
+  transition: transform 1.6s var(--ease-out);
+}
+.page-hero__media:hover img { transform: scale(1.04); }
+
+@media (min-width: 960px) {
+  .page-hero__grid {
+    grid-template-columns: 7fr 5fr;
+    align-items: center;
+    gap: clamp(3rem, 5vw, 5rem);
+  }
+  .page-hero__media { aspect-ratio: 4 / 5; }
+}
+
+/* ══════════════════════════════════════════════════════════════
+   Form section intro
+   ══════════════════════════════════════════════════════════════ */
+.form-section__header {
+  max-width: 620px;
+  margin-bottom: clamp(2.5rem, 5vw, 4rem);
+}
+.form-section__intro {
+  font-size: 1rem;
+  line-height: 1.65;
+  color: var(--graphite);
+  opacity: 0.78;
+  margin: 1.25rem 0 0;
+  max-width: 52ch;
+}
+.form-section__req {
+  color: var(--emerald);
+  font-weight: 500;
+}
+
+/* ══════════════════════════════════════════════════════════════
+   Form container — max width, generous spacing
+   ══════════════════════════════════════════════════════════════ */
+.inquiry {
+  max-width: 920px;
+  margin: 0 auto;
+}
+
+/* ══════════════════════════════════════════════════════════════
+   Form blocks (fieldsets)
+   ══════════════════════════════════════════════════════════════ */
+.form-block {
+  border: 0;
+  padding: 0;
+  margin: 0 0 clamp(3rem, 5vw, 4rem);
+}
+.form-block::after {
+  content: "";
+  display: table;
+  clear: both;
+}
+.form-block:last-of-type { margin-bottom: 2rem; }
+
+.form-block__legend {
+  float: left;
+  width: 100%;
+  padding: 0;
+  margin-bottom: 1.5rem;
+  display: flex;
+  align-items: baseline;
+  gap: 1rem;
+  padding-bottom: 1rem;
+  border-bottom: 1px solid var(--graphite-line);
+}
+.form-block__num {
+  font-family: var(--ff-mono);
+  font-size: 0.72rem;
+  font-weight: 500;
+  letter-spacing: 0.14em;
+  color: var(--emerald);
+  flex-shrink: 0;
+}
+.form-block__title {
+  font-family: var(--ff-serif);
+  font-weight: 400;
+  font-size: clamp(1.4rem, 1.7vw + 0.5rem, 1.85rem);
+  line-height: 1.15;
+  color: var(--graphite);
+}
+
+.form-block__note {
+  font-size: 0.92rem;
+  line-height: 1.55;
+  color: var(--graphite);
+  opacity: 0.72;
+  margin: 0 0 1.5rem;
+  max-width: 56ch;
+}
+
+/* ══════════════════════════════════════════════════════════════
+   Form grid — 1 col mobile, 2 col desktop
+   ══════════════════════════════════════════════════════════════ */
+.form-grid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 1.25rem;
+}
+@media (min-width: 720px) {
+  .form-grid {
+    grid-template-columns: 1fr 1fr;
+    gap: 1.5rem 1.75rem;
+  }
+  .field--full { grid-column: 1 / -1; }
+}
+
+/* ══════════════════════════════════════════════════════════════
+   Fields
+   ══════════════════════════════════════════════════════════════ */
+.field {
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+}
+.field__label {
+  font-family: var(--ff-mono);
+  font-size: 0.68rem;
+  font-weight: 500;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: var(--graphite);
+  display: block;
+}
+.field__req {
+  color: var(--emerald);
+  margin-left: 2px;
+}
+.field__hint-inline {
+  font-family: var(--ff-sans);
+  font-size: 0.85em;
+  letter-spacing: 0;
+  text-transform: none;
+  color: var(--graphite);
+  opacity: 0.55;
+  margin-left: 2px;
+}
+
+.field__input,
+.field__textarea,
+.field__select {
+  font-family: var(--ff-sans);
+  font-size: 0.98rem;
+  line-height: 1.5;
+  color: var(--graphite);
+  background: var(--white);
+  border: 1px solid var(--graphite-line);
+  border-radius: 2px;
+  padding: 0.85rem 1rem;
+  width: 100%;
+  transition: border-color .3s var(--ease-out), box-shadow .3s var(--ease-out),
+              background .3s var(--ease-out);
+  -webkit-appearance: none;
+  appearance: none;
+}
+.field__input::placeholder,
+.field__textarea::placeholder {
+  color: var(--graphite);
+  opacity: 0.38;
+}
+
+.field__input:hover,
+.field__textarea:hover,
+.field__select:hover {
+  border-color: rgba(23, 27, 25, 0.22);
+}
+
+.field__input:focus,
+.field__textarea:focus,
+.field__select:focus {
+  outline: none;
+  border-color: var(--emerald);
+  box-shadow: 0 0 0 3px rgba(31, 73, 57, 0.14);
+}
+
+.field__textarea {
+  resize: vertical;
+  min-height: 96px;
+  font-family: var(--ff-sans);
+}
+
+.field__select {
+  background-image:
+    url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 12 8' fill='none' stroke='%23171B19' stroke-width='1.4'><path d='M1 1l5 5 5-5'/></svg>");
+  background-repeat: no-repeat;
+  background-position: right 1rem center;
+  background-size: 12px 8px;
+  padding-right: 2.5rem;
+  cursor: pointer;
+}
+
+/* Error state */
+.field--error .field__input,
+.field--error .field__textarea,
+.field--error .field__select {
+  border-color: var(--error);
+  background: var(--error-soft);
+}
+.field--error .field__input:focus,
+.field--error .field__textarea:focus,
+.field--error .field__select:focus {
+  border-color: var(--error);
+  box-shadow: 0 0 0 3px var(--error-soft);
+}
+.field__error {
+  font-family: var(--ff-mono);
+  font-size: 0.68rem;
+  letter-spacing: 0.04em;
+  line-height: 1.5;
+  color: var(--error);
+  margin: 0;
+}
+.field__error[hidden] { display: none; }
+
+/* ══════════════════════════════════════════════════════════════
+   Project-type cards (checkbox cards)
+   ══════════════════════════════════════════════════════════════ */
+.type-grid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 0.75rem;
+}
+@media (min-width: 560px) {
+  .type-grid {
+    grid-template-columns: 1fr 1fr;
+    gap: 1rem;
+  }
+}
+@media (min-width: 880px) {
+  .type-grid {
+    grid-template-columns: 1fr 1fr 1fr;
+  }
+}
+
+.type-card {
+  position: relative;
+  display: block;
+  cursor: pointer;
+}
+.type-card input {
+  position: absolute;
+  opacity: 0;
+  pointer-events: none;
+}
+
+.type-card__inner {
+  display: flex;
+  flex-direction: column;
+  gap: 0.6rem;
+  padding: 1.1rem 1.2rem;
+  border: 1px solid var(--graphite-line);
+  border-radius: 2px;
+  background: var(--white);
+  transition: border-color .3s var(--ease-out), background .3s var(--ease-out),
+              transform .3s var(--ease-out);
+  min-height: 100%;
+}
+.type-card:hover .type-card__inner {
+  border-color: rgba(23, 27, 25, 0.28);
+  transform: translateY(-1px);
+}
+
+.type-card__check {
+  width: 18px;
+  height: 18px;
+  border: 1px solid var(--graphite);
+  border-radius: 2px;
+  position: relative;
+  flex-shrink: 0;
+  opacity: 0.7;
+  transition: background .25s var(--ease-out), border-color .25s var(--ease-out);
+}
+.type-card__check::after {
+  content: "";
+  position: absolute;
+  left: 5px; top: 1px;
+  width: 6px; height: 11px;
+  border-right: 2px solid var(--ivory);
+  border-bottom: 2px solid var(--ivory);
+  transform: rotate(45deg) scale(0);
+  transform-origin: center;
+  transition: transform .25s var(--ease-out);
+}
+
+.type-card__title {
+  font-family: var(--ff-serif);
+  font-weight: 400;
+  font-size: 1.2rem;
+  line-height: 1.2;
+  color: var(--graphite);
+  margin: 0;
+}
+.type-card__sub {
+  font-size: 0.85rem;
+  line-height: 1.45;
+  color: var(--graphite);
+  opacity: 0.62;
+}
+
+/* Selected state */
+.type-card input:checked ~ .type-card__inner {
+  border-color: var(--emerald);
+  background: rgba(31, 73, 57, 0.04);
+}
+.type-card input:checked ~ .type-card__inner .type-card__check {
+  background: var(--emerald);
+  border-color: var(--emerald);
+  opacity: 1;
+}
+.type-card input:checked ~ .type-card__inner .type-card__check::after {
+  transform: rotate(45deg) scale(1);
+}
+
+/* Focus state (keyboard) */
+.type-card input:focus-visible ~ .type-card__inner {
+  outline: 2px solid var(--champagne);
+  outline-offset: 3px;
+}
+
+/* ══════════════════════════════════════════════════════════════
+   Form actions
+   ══════════════════════════════════════════════════════════════ */
+.form-actions {
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+  align-items: flex-start;
+  padding-top: 1rem;
+}
+.form-actions .btn { min-width: 200px; }
+.form-actions__note {
+  font-size: 0.85rem;
+  line-height: 1.55;
+  color: var(--graphite);
+  opacity: 0.62;
+  margin: 0;
+  max-width: 52ch;
+}
+
+@media (min-width: 720px) {
+  .form-actions {
+    flex-direction: row;
+    align-items: center;
+    gap: 1.5rem;
+  }
+  .form-actions__note { max-width: 46ch; }
+}
+
+/* ══════════════════════════════════════════════════════════════
+   Status panel — injected by JS after valid submit.
+   Two variants: "ready" (no backend) and "success" (backend ok).
+   ══════════════════════════════════════════════════════════════ */
+.form-status {
+  margin-top: 2rem;
+}
+.form-status:empty { display: none; }
+
+.status-panel {
+  padding: 1.75rem 1.75rem;
+  border: 1px solid var(--success-border);
+  border-left-width: 3px;
+  border-radius: 2px;
+  background: var(--success-bg);
+  display: grid;
+  gap: 1.25rem;
+}
+.status-panel--info {
+  border-color: var(--success-border);
+  background: var(--success-bg);
+}
+.status-panel--error {
+  border-color: var(--error-border);
+  background: var(--error-soft);
+}
+
+.status-panel__head {
+  display: flex;
+  align-items: baseline;
+  gap: 1rem;
+}
+.status-panel__icon {
+  font-family: var(--ff-mono);
+  font-size: 0.78rem;
+  font-weight: 500;
+  letter-spacing: 0.08em;
+  color: var(--emerald);
+  flex-shrink: 0;
+  padding: 0.35rem 0.6rem;
+  border: 1px solid var(--emerald);
+  border-radius: 2px;
+  text-transform: uppercase;
+}
+.status-panel--error .status-panel__icon {
+  color: var(--error);
+  border-color: var(--error);
+}
+
+.status-panel__title {
+  font-family: var(--ff-serif);
+  font-weight: 400;
+  font-size: clamp(1.3rem, 1.5vw + 0.5rem, 1.6rem);
+  line-height: 1.2;
+  color: var(--graphite);
+  margin: 0;
+}
+.status-panel__body {
+  font-size: 0.96rem;
+  line-height: 1.65;
+  color: var(--graphite);
+  opacity: 0.86;
+  margin: 0;
+  max-width: 62ch;
+}
+.status-panel__body strong { font-weight: 500; color: var(--emerald); }
+
+.status-panel__actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.75rem;
+  margin-top: 0.25rem;
+}
+
+.status-panel__note {
+  font-family: var(--ff-mono);
+  font-size: 0.7rem;
+  letter-spacing: 0.08em;
+  line-height: 1.6;
+  color: var(--graphite);
+  opacity: 0.62;
+  margin: 0;
+}
+.status-panel__note a {
+  color: var(--emerald);
+  text-decoration: underline;
+  text-decoration-thickness: 1px;
+  text-underline-offset: 2px;
+}
+.status-panel__note a:hover { color: var(--emerald); opacity: 0.8; }
+
+/* ══════════════════════════════════════════════════════════════
+   Reassurance section
+   ══════════════════════════════════════════════════════════════ */
+.reassurance {
+  padding-bottom: clamp(5rem, 8vw, 7rem);
+}
+.reassurance__steps {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: clamp(2rem, 3vw, 3rem);
+  margin-top: clamp(2rem, 4vw, 3rem);
+}
+.reassurance__step {
+  padding-top: 1.5rem;
+  border-top: 1px solid var(--forest-line);
+}
+.reassurance__num {
+  font-family: var(--ff-mono);
+  font-size: 0.78rem;
+  letter-spacing: 0.14em;
+  color: var(--champagne);
+  display: block;
+  margin-bottom: 1rem;
+}
+.reassurance__step-title {
+  font-family: var(--ff-serif);
+  font-weight: 400;
+  font-size: clamp(1.35rem, 1.5vw + 0.5rem, 1.75rem);
+  line-height: 1.15;
+  color: var(--ivory);
+  margin: 0 0 0.65rem;
+}
+.reassurance__step-desc {
+  font-size: 0.95rem;
+  line-height: 1.55;
+  color: var(--ivory-dim);
+  margin: 0;
+  max-width: 42ch;
+}
+
+@media (min-width: 720px) {
+  .reassurance__steps {
+    grid-template-columns: repeat(3, 1fr);
+  }
+}
+
+/* ══════════════════════════════════════════════════════════════
+   Submit button disabled state
+   ══════════════════════════════════════════════════════════════ */
+.btn[disabled] {
+  opacity: 0.6;
+  cursor: not-allowed;
+  pointer-events: none;
+}
+
+/* ══════════════════════════════════════════════════════════════
+   Reduced motion — inherited from styles.css
+   ══════════════════════════════════════════════════════════════ */

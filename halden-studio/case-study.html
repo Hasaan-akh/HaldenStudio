@@ -1,0 +1,367 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+  <!-- Default metadata — updated dynamically by case-study.js -->
+  <title>Case Study — Halden Studio®</title>
+  <meta name="description" content="Case study from Halden Studio — a demonstration concept illustrating our approach to design, development, and digital problem-solving." />
+  <meta name="theme-color" content="#102B24" />
+  <link rel="canonical" href="https://haldenstudio.com/case-study" />
+
+  <meta property="og:type" content="article" />
+  <meta property="og:title" content="Case Study — Halden Studio®" />
+  <meta property="og:description" content="A demonstration concept from Halden Studio's Selected Work." />
+  <meta property="og:url" content="https://haldenstudio.com/case-study" />
+  <meta property="og:image" content="https://images.unsplash.com/photo-1511818966892-d7d671e672a2?auto=format&fit=crop&w=1200&q=80" />
+
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="Case Study — Halden Studio®" />
+  <meta name="twitter:description" content="A demonstration concept from Halden Studio's Selected Work." />
+
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' fill='%23102B24'/%3E%3Ctext x='16' y='22' font-family='Georgia,serif' font-size='18' fill='%23E9E5DA' text-anchor='middle'%3EH%3C/text%3E%3C/svg%3E" />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Inter:wght@300;400;500;600&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet" />
+
+  <link rel="stylesheet" href="styles.css" />
+  <link rel="stylesheet" href="case-study.css" />
+</head>
+
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <!-- NAVIGATION -->
+  <header class="nav" id="nav" role="banner">
+    <div class="nav__inner">
+      <a class="brand" href="index.html" aria-label="Halden Studio — home">
+        <span class="brand__name">Halden Studio</span>
+        <span class="brand__reg">®</span>
+      </a>
+      <nav class="nav__links" aria-label="Primary">
+        <a href="index.html"          class="nav__link">Home</a>
+        <a href="about.html"          class="nav__link">About</a>
+        <a href="services.html"       class="nav__link">Services</a>
+        <a href="work.html"           class="nav__link is-active">Work</a>
+        <a href="index.html#approach" class="nav__link">Approach</a>
+        <a href="engagement.html"     class="nav__link">Engagement</a>
+        <a href="contact.html"        class="nav__link">Contact</a>
+      </nav>
+      <div class="nav__actions">
+        <a href="start-project.html" class="btn btn--solid btn--sm nav__cta">Start a Project</a>
+        <button class="nav__toggle" id="navToggle" aria-label="Open menu" aria-expanded="false" aria-controls="mobileMenu">
+          <span></span><span></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <div class="drawer" id="mobileMenu" aria-hidden="true">
+    <nav class="drawer__links" aria-label="Mobile">
+      <a href="index.html"          class="drawer__link">Home</a>
+      <a href="about.html"          class="drawer__link">About</a>
+      <a href="services.html"       class="drawer__link">Services</a>
+      <a href="work.html"           class="drawer__link">Work</a>
+      <a href="index.html#approach" class="drawer__link">Approach</a>
+      <a href="engagement.html"     class="drawer__link">Engagement</a>
+      <a href="contact.html"        class="drawer__link">Contact</a>
+    </nav>
+    <a href="start-project.html" class="btn btn--solid drawer__cta">Start a Project</a>
+  </div>
+
+  <main id="main">
+
+    <!-- ══════════════════════════════════════════════════════
+         NOT FOUND STATE
+         ══════════════════════════════════════════════════════ -->
+    <section class="section section--dark cs-error" id="csError" hidden aria-labelledby="error-title">
+      <div class="container">
+        <p class="kicker kicker--light">Not found</p>
+        <h1 class="cs-error__title" id="error-title">This project could not be found.</h1>
+        <p class="cs-error__text">
+          The case study you're looking for may have been moved, renamed, or
+          may not exist. Browse our selected work to see what's available.
+        </p>
+        <a href="work.html" class="btn btn--solid">View Selected Work</a>
+      </div>
+    </section>
+
+    <!-- ══════════════════════════════════════════════════════
+         DIRECTORY STATE (shown when no project param)
+         ══════════════════════════════════════════════════════ -->
+    <section class="section section--dark cs-error" id="csDirectory" hidden aria-labelledby="directory-title">
+      <div class="container">
+        <p class="kicker kicker--light">Selected Work</p>
+        <h1 class="cs-error__title" id="directory-title">Choose a project.</h1>
+        <p class="cs-error__text">
+          Browse our case studies to see what we build, how we think, and the
+          approach behind each demonstration concept.
+        </p>
+        <div class="cs-directory__list" id="csDirectoryList"></div>
+        <a href="work.html" class="btn btn--solid">View All Projects</a>
+      </div>
+    </section>
+
+    <!-- ══════════════════════════════════════════════════════
+         MAIN CONTENT (populated by case-study.js)
+         ══════════════════════════════════════════════════════ -->
+    <div id="csContent" hidden>
+
+      <!-- HERO -->
+      <section class="section section--dark cs-hero" aria-labelledby="cs-title">
+        <div class="container">
+          <a href="work.html" class="cs-breadcrumb">
+            <span aria-hidden="true">←</span> Back to Selected Work
+          </a>
+
+          <span class="cs-badge" id="csBadge" hidden></span>
+
+          <p class="kicker kicker--light" id="csKicker"></p>
+          <h1 class="cs-hero__title" id="cs-title" data-cs-fill="name"></h1>
+          <p class="cs-hero__tagline" data-cs-fill="tagline"></p>
+
+          <dl class="cs-hero__meta" id="csMeta"></dl>
+
+          <div class="cs-hero__media">
+            <img id="csHeroImage" alt="" fetchpriority="high" decoding="async" />
+          </div>
+        </div>
+      </section>
+
+      <!-- BODY -->
+      <section class="section section--light cs-body">
+        <div class="container">
+          <div class="cs-body__layout">
+
+            <!-- TOC -->
+            <aside class="cs-toc" aria-labelledby="cs-toc-title">
+              <p class="cs-toc__title" id="cs-toc-title">Contents</p>
+              <nav aria-label="Case study sections">
+                <ul class="cs-toc__list">
+                  <li><a class="cs-toc__link" href="#overview"><span class="cs-toc__num">01</span>Overview</a></li>
+                  <li><a class="cs-toc__link" href="#context"><span class="cs-toc__num">02</span>Business Context</a></li>
+                  <li><a class="cs-toc__link" href="#objectives"><span class="cs-toc__num">03</span>Objectives</a></li>
+                  <li><a class="cs-toc__link" href="#challenges"><span class="cs-toc__num">04</span>Challenges</a></li>
+                  <li><a class="cs-toc__link" href="#strategy"><span class="cs-toc__num">05</span>Strategy</a></li>
+                  <li><a class="cs-toc__link" href="#design"><span class="cs-toc__num">06</span>Design Direction</a></li>
+                  <li><a class="cs-toc__link" href="#development"><span class="cs-toc__num">07</span>Development</a></li>
+                  <li><a class="cs-toc__link" href="#features"><span class="cs-toc__num">08</span>Key Features</a></li>
+                  <li><a class="cs-toc__link" href="#technologies"><span class="cs-toc__num">09</span>Technologies</a></li>
+                  <li><a class="cs-toc__link" href="#deliverables"><span class="cs-toc__num">10</span>Deliverables</a></li>
+                  <li><a class="cs-toc__link" href="#screenshots"><span class="cs-toc__num">11</span>Screenshots</a></li>
+                </ul>
+              </nav>
+            </aside>
+
+            <!-- CONTENT -->
+            <article class="cs-content">
+
+              <div class="cs-note" id="csTypeNote" hidden></div>
+
+              <section class="cs-section" id="overview">
+                <div class="cs-section__head">
+                  <span class="cs-section__num">01</span>
+                  <h2 class="cs-section__title">Overview</h2>
+                </div>
+                <div class="cs-section__body" data-cs-fill="overview"></div>
+              </section>
+
+              <section class="cs-section" id="context">
+                <div class="cs-section__head">
+                  <span class="cs-section__num">02</span>
+                  <h2 class="cs-section__title">Business Context</h2>
+                </div>
+                <div class="cs-section__body" data-cs-fill="businessContext"></div>
+              </section>
+
+              <section class="cs-section" id="objectives">
+                <div class="cs-section__head">
+                  <span class="cs-section__num">03</span>
+                  <h2 class="cs-section__title">Objectives</h2>
+                </div>
+                <div class="cs-section__body">
+                  <ul class="cs-list" data-cs-fill="objectives"></ul>
+                </div>
+              </section>
+
+              <section class="cs-section" id="challenges">
+                <div class="cs-section__head">
+                  <span class="cs-section__num">04</span>
+                  <h2 class="cs-section__title">Challenges</h2>
+                </div>
+                <div class="cs-section__body">
+                  <ul class="cs-list" data-cs-fill="challenges"></ul>
+                </div>
+              </section>
+
+              <section class="cs-section" id="strategy">
+                <div class="cs-section__head">
+                  <span class="cs-section__num">05</span>
+                  <h2 class="cs-section__title">Strategy</h2>
+                </div>
+                <div class="cs-section__body" data-cs-fill="strategy"></div>
+              </section>
+
+              <section class="cs-section" id="design">
+                <div class="cs-section__head">
+                  <span class="cs-section__num">06</span>
+                  <h2 class="cs-section__title">Design Direction</h2>
+                </div>
+                <div class="cs-section__body" data-cs-fill="designDirection"></div>
+              </section>
+
+              <section class="cs-section" id="development">
+                <div class="cs-section__head">
+                  <span class="cs-section__num">07</span>
+                  <h2 class="cs-section__title">Development</h2>
+                </div>
+                <div class="cs-section__body" data-cs-fill="development"></div>
+              </section>
+
+              <section class="cs-section" id="features">
+                <div class="cs-section__head">
+                  <span class="cs-section__num">08</span>
+                  <h2 class="cs-section__title">Key Features</h2>
+                </div>
+                <div class="cs-section__body">
+                  <ul class="cs-list" data-cs-fill="keyFeatures"></ul>
+                </div>
+              </section>
+
+              <section class="cs-section" id="technologies">
+                <div class="cs-section__head">
+                  <span class="cs-section__num">09</span>
+                  <h2 class="cs-section__title">Technologies</h2>
+                </div>
+                <div class="cs-section__body">
+                  <ul class="cs-list" data-cs-fill="technologies"></ul>
+                </div>
+              </section>
+
+              <section class="cs-section" id="deliverables">
+                <div class="cs-section__head">
+                  <span class="cs-section__num">10</span>
+                  <h2 class="cs-section__title">Final Deliverables</h2>
+                </div>
+                <div class="cs-section__body">
+                  <ul class="cs-list" data-cs-fill="deliverables"></ul>
+                </div>
+                <div class="cs-live" id="csLive" hidden></div>
+              </section>
+
+              <section class="cs-section" id="screenshots">
+                <div class="cs-section__head">
+                  <span class="cs-section__num">11</span>
+                  <h2 class="cs-section__title">Screenshots</h2>
+                </div>
+                <div class="cs-screenshots" id="csScreenshots"></div>
+              </section>
+
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- PREV / NEXT -->
+      <section class="section section--dark cs-prevnext" aria-label="Project navigation">
+        <div class="container">
+          <div class="cs-prevnext__grid" id="csPrevNext"></div>
+        </div>
+      </section>
+
+      <!-- RELATED PROJECTS -->
+      <section class="section section--light cs-related" aria-labelledby="related-title">
+        <div class="container">
+          <header class="cs-related__head">
+            <p class="kicker">Related work</p>
+            <h2 class="h2" id="related-title">Explore more case studies.</h2>
+          </header>
+          <div class="cs-related__grid" id="csRelated"></div>
+        </div>
+      </section>
+
+      <!-- CLOSING CTA -->
+      <section class="section section--emerald cs-cta" aria-labelledby="cta-title">
+        <div class="cta-final__glow" aria-hidden="true"></div>
+        <div class="container cta-final__inner">
+          <p class="kicker kicker--light">Back to portfolio</p>
+          <h2 class="cta-final__title" id="cta-title">
+            Explore more <em>work.</em>
+          </h2>
+          <p class="cta-final__sub">
+            Or start a conversation about your own project.
+          </p>
+          <div class="cta-final__actions">
+            <a href="work.html" class="btn btn--solid btn--lg">View All Projects</a>
+            <a href="start-project.html" class="btn btn--outline btn--outline-light btn--lg">Start a Project</a>
+          </div>
+        </div>
+      </section>
+
+    </div>
+  </main>
+
+  <!-- FOOTER -->
+  <footer class="footer" role="contentinfo">
+    <div class="container footer__grid">
+      <div class="footer__brand">
+        <a class="brand brand--footer" href="index.html" aria-label="Halden Studio — home">
+          <span class="brand__name">Halden Studio</span>
+          <span class="brand__reg">®</span>
+        </a>
+        <p class="footer__desc">
+          Digital business solutions. We build the digital foundation for
+          ambitious businesses — with intention, craftsmanship, and a
+          long-term perspective.
+        </p>
+      </div>
+      <nav class="footer__col" aria-label="Footer navigation">
+        <h4 class="footer__heading">Navigate</h4>
+        <ul class="footer__list">
+          <li><a href="index.html">Home</a></li>
+          <li><a href="about.html">About</a></li>
+          <li><a href="services.html">Services</a></li>
+          <li><a href="work.html">Work</a></li>
+          <li><a href="index.html#approach">Approach</a></li>
+          <li><a href="engagement.html">Engagement</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </nav>
+      <nav class="footer__col" aria-label="Services navigation">
+        <h4 class="footer__heading">Services</h4>
+        <ul class="footer__list">
+          <li><a href="services.html#websites">Websites</a></li>
+          <li><a href="services.html#web-applications">Web Applications</a></li>
+          <li><a href="services.html#ecommerce">E-commerce</a></li>
+          <li><a href="services.html#business-systems">Business Systems</a></li>
+          <li><a href="services.html#infrastructure">Digital Infrastructure</a></li>
+        </ul>
+      </nav>
+      <div class="footer__col">
+        <h4 class="footer__heading">Contact</h4>
+        <ul class="footer__list">
+          <li><a href="mailto:hello@haldenstudio.com">hello@haldenstudio.com</a></li>
+          <li><a href="https://wa.me/10000000000" target="_blank" rel="noopener">WhatsApp</a></li>
+          <li><a href="start-project.html">Start a project</a></li>
+          <li class="footer__muted">Remote — Worldwide</li>
+        </ul>
+      </div>
+    </div>
+    <div class="container footer__bottom">
+      <p class="footer__legal">
+        © <span id="year">2025</span> Halden Studio®. All rights reserved.
+      </p>
+      <ul class="footer__legal-links">
+        <li><a href="privacy.html">Privacy Policy</a></li>
+        <li><a href="terms.html">Terms &amp; Conditions</a></li>
+      </ul>
+    </div>
+  </footer>
+
+  <script src="work-data.js" defer></script>
+  <script src="main.js" defer></script>
+  <script src="case-study.js" defer></script>
+</body>
+</html>

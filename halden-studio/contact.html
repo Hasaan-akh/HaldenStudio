@@ -1,0 +1,427 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+  <title>Contact — Halden Studio®</title>
+  <meta name="description" content="Get in touch with Halden Studio. Questions, ideas, project discussions, and business partnerships — we'd be glad to hear from you." />
+  <meta name="theme-color" content="#102B24" />
+  <link rel="canonical" href="https://haldenstudio.com/contact" />
+
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="Contact — Halden Studio®" />
+  <meta property="og:description" content="Good work begins with a conversation. Have a question, an idea, or a potential collaboration in mind?" />
+  <meta property="og:url" content="https://haldenstudio.com/contact" />
+  <meta property="og:image" content="https://images.unsplash.com/photo-1497366811353-6870744d04b2?auto=format&fit=crop&w=1200&q=80" />
+
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="Contact — Halden Studio®" />
+  <meta name="twitter:description" content="Good work begins with a conversation." />
+
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' fill='%23102B24'/%3E%3Ctext x='16' y='22' font-family='Georgia,serif' font-size='18' fill='%23E9E5DA' text-anchor='middle'%3EH%3C/text%3E%3C/svg%3E" />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Inter:wght@300;400;500;600&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet" />
+
+  <link rel="stylesheet" href="styles.css" />
+  <link rel="stylesheet" href="contact.css" />
+</head>
+
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <!-- ══════════════════════════════════════════════════════════
+       NAVIGATION
+       ══════════════════════════════════════════════════════════ -->
+  <header class="nav" id="nav" role="banner">
+    <div class="nav__inner">
+      <a class="brand" href="index.html" aria-label="Halden Studio — home">
+        <span class="brand__name">Halden Studio</span>
+        <span class="brand__reg">®</span>
+      </a>
+
+      <nav class="nav__links" aria-label="Primary">
+        <a href="index.html"          class="nav__link">Home</a>
+        <a href="about.html"          class="nav__link">About</a>
+        <a href="services.html"       class="nav__link">Services</a>
+        <a href="work.html"           class="nav__link">Work</a>
+        <a href="index.html#approach" class="nav__link">Approach</a>
+        <a href="engagement.html"     class="nav__link">Engagement</a>
+        <a href="contact.html"        class="nav__link is-active" aria-current="page">Contact</a>
+      </nav>
+
+      <div class="nav__actions">
+        <a href="start-project.html" class="btn btn--solid btn--sm nav__cta">Start a Project</a>
+        <button class="nav__toggle" id="navToggle" aria-label="Open menu" aria-expanded="false" aria-controls="mobileMenu">
+          <span></span><span></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <div class="drawer" id="mobileMenu" aria-hidden="true">
+    <nav class="drawer__links" aria-label="Mobile">
+      <a href="index.html"          class="drawer__link">Home</a>
+      <a href="about.html"          class="drawer__link">About</a>
+      <a href="services.html"       class="drawer__link">Services</a>
+      <a href="work.html"           class="drawer__link">Work</a>
+      <a href="index.html#approach" class="drawer__link">Approach</a>
+      <a href="engagement.html"     class="drawer__link">Engagement</a>
+      <a href="contact.html"        class="drawer__link" aria-current="page">Contact</a>
+    </nav>
+    <a href="start-project.html" class="btn btn--solid drawer__cta">Start a Project</a>
+  </div>
+
+  <main id="main">
+
+    <!-- ══════════════════════════════════════════════════════
+         HERO
+         ══════════════════════════════════════════════════════ -->
+    <section class="section section--dark page-hero" aria-labelledby="page-hero-title">
+      <div class="container">
+        <div class="page-hero__grid">
+          <div class="page-hero__body">
+            <p class="kicker kicker--light" data-reveal>Get in touch</p>
+            <h1 class="page-hero__title" id="page-hero-title" data-reveal style="--i:1">
+              Good work begins with a conversation.
+            </h1>
+            <p class="page-hero__lead" data-reveal style="--i:2">
+              Have a question, an idea, or a potential collaboration in mind?
+              We'd be glad to hear from you.
+            </p>
+          </div>
+          <div class="page-hero__media" data-reveal style="--i:3">
+            <img
+              src="https://images.unsplash.com/photo-1497366811353-6870744d04b2?auto=format&fit=crop&w=1400&q=80"
+              alt="Bright, open workspace suggesting a welcoming studio"
+              fetchpriority="high"
+              decoding="async" />
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ══════════════════════════════════════════════════════
+         CONTACT METHODS
+         ══════════════════════════════════════════════════════ -->
+    <section class="section section--light contact-methods" aria-labelledby="methods-title">
+      <div class="container">
+        <header class="section-head section-head--stack">
+          <div>
+            <p class="kicker" data-reveal>Ways to reach us</p>
+            <h2 class="h2" id="methods-title" data-reveal style="--i:1">
+              Contact information.
+            </h2>
+          </div>
+          <p class="section-head__note" data-reveal style="--i:2">
+            Choose the route that fits what you have in mind — for detailed
+            project inquiries, the Start a Project page is the best starting
+            point.
+          </p>
+        </header>
+
+        <!--
+          ⚠ CONFIGURATION NOTE
+          The email and WhatsApp link below are placeholders used
+          consistently across the Halden Studio site. Update them
+          with the verified contact details before going live.
+        -->
+        <div class="contact-methods__grid">
+
+          <article class="contact-method" data-reveal>
+            <span class="contact-method__num">01</span>
+            <h3 class="contact-method__title">General inquiries</h3>
+            <p class="contact-method__desc">
+              Questions about Halden Studio, our approach, or anything else —
+              send us a note and we'll get back to you.
+            </p>
+            <a href="mailto:hello@haldenstudio.com" class="contact-method__link">
+              hello@haldenstudio.com
+              <span aria-hidden="true">→</span>
+            </a>
+          </article>
+
+          <article class="contact-method" data-reveal style="--i:1">
+            <span class="contact-method__num">02</span>
+            <h3 class="contact-method__title">Project inquiries</h3>
+            <p class="contact-method__desc">
+              Ready to build a website, digital product, or business system?
+              Share your requirements and we'll take it from there.
+            </p>
+            <a href="start-project.html" class="contact-method__link">
+              Start a Project
+              <span aria-hidden="true">→</span>
+            </a>
+          </article>
+
+          <article class="contact-method" data-reveal style="--i:2">
+            <span class="contact-method__num">03</span>
+            <h3 class="contact-method__title">Business partnerships</h3>
+            <p class="contact-method__desc">
+              Collaboration, partnership, and vendor conversations — reach us
+              via WhatsApp for a direct line.
+            </p>
+            <a href="https://wa.me/10000000000" target="_blank" rel="noopener" class="contact-method__link">
+              WhatsApp
+              <span aria-hidden="true">→</span>
+            </a>
+          </article>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- ══════════════════════════════════════════════════════
+         GENERAL CONTACT FORM
+         ══════════════════════════════════════════════════════ -->
+    <section class="section section--dark contact-form-section" aria-labelledby="form-title">
+      <div class="container">
+
+        <header class="form-section__header" data-reveal>
+          <p class="kicker kicker--light">Send a message</p>
+          <h2 class="h2 h2--light" id="form-title">Tell us what's on your mind.</h2>
+          <p class="form-section__intro">
+            For general questions, collaborations, or existing project
+            conversations. Fields marked with
+            <span class="form-section__req" aria-hidden="true">*</span>
+            are required.
+          </p>
+        </header>
+
+        <form
+          class="inquiry contact-form"
+          data-contact-form
+          data-endpoint=""
+          novalidate
+          aria-labelledby="form-title">
+
+          <fieldset class="form-block" data-reveal>
+            <legend class="form-block__legend">
+              <span class="form-block__num">01</span>
+              <span class="form-block__title">About you</span>
+            </legend>
+
+            <div class="form-grid">
+              <div class="field" data-field>
+                <label class="field__label" for="f-name">
+                  Full name <span class="field__req" aria-hidden="true">*</span>
+                </label>
+                <input
+                  class="field__input"
+                  type="text"
+                  id="f-name"
+                  name="name"
+                  required
+                  aria-required="true"
+                  aria-describedby="f-name-error"
+                  autocomplete="name"
+                  placeholder="e.g. Amina Rashid" />
+                <p class="field__error" id="f-name-error" role="alert" hidden></p>
+              </div>
+
+              <div class="field" data-field>
+                <label class="field__label" for="f-email">
+                  Email address <span class="field__req" aria-hidden="true">*</span>
+                </label>
+                <input
+                  class="field__input"
+                  type="email"
+                  id="f-email"
+                  name="email"
+                  required
+                  aria-required="true"
+                  aria-describedby="f-email-error"
+                  autocomplete="email"
+                  placeholder="you@company.com" />
+                <p class="field__error" id="f-email-error" role="alert" hidden></p>
+              </div>
+            </div>
+          </fieldset>
+
+          <fieldset class="form-block" data-reveal>
+            <legend class="form-block__legend">
+              <span class="form-block__num">02</span>
+              <span class="form-block__title">Your message</span>
+            </legend>
+
+            <div class="form-grid">
+              <div class="field" data-field>
+                <label class="field__label" for="f-subject">
+                  Subject <span class="field__req" aria-hidden="true">*</span>
+                </label>
+                <input
+                  class="field__input"
+                  type="text"
+                  id="f-subject"
+                  name="subject"
+                  required
+                  aria-required="true"
+                  aria-describedby="f-subject-error"
+                  placeholder="e.g. Question about engagement models" />
+                <p class="field__error" id="f-subject-error" role="alert" hidden></p>
+              </div>
+
+              <div class="field" data-field>
+                <label class="field__label" for="f-reason">
+                  Reason for contacting <span class="field__req" aria-hidden="true">*</span>
+                </label>
+                <select
+                  class="field__select"
+                  id="f-reason"
+                  name="reason"
+                  required
+                  aria-required="true"
+                  aria-describedby="f-reason-error">
+                  <option value="">Select a reason</option>
+                  <option value="General inquiry">General inquiry</option>
+                  <option value="Existing project">Existing project</option>
+                  <option value="Partnership">Partnership</option>
+                  <option value="Other">Other</option>
+                </select>
+                <p class="field__error" id="f-reason-error" role="alert" hidden></p>
+              </div>
+
+              <div class="field field--full" data-field>
+                <label class="field__label" for="f-message">
+                  Message <span class="field__req" aria-hidden="true">*</span>
+                </label>
+                <textarea
+                  class="field__textarea"
+                  id="f-message"
+                  name="message"
+                  rows="6"
+                  required
+                  aria-required="true"
+                  aria-describedby="f-message-error"
+                  placeholder="Share your question, idea, or the context you'd like us to understand."></textarea>
+                <p class="field__error" id="f-message-error" role="alert" hidden></p>
+              </div>
+            </div>
+          </fieldset>
+
+          <div class="form-actions" data-reveal>
+            <button type="submit" class="btn btn--solid btn--lg" data-submit>
+              Send Message
+            </button>
+            <p class="form-actions__note">
+              By submitting, you agree to be contacted about your inquiry.
+              Your information is used solely for this purpose.
+            </p>
+          </div>
+
+          <div class="form-status" data-status role="status" aria-live="polite"></div>
+
+        </form>
+      </div>
+    </section>
+
+    <!-- ══════════════════════════════════════════════════════
+         START A PROJECT DISTINCTION
+         ══════════════════════════════════════════════════════ -->
+    <section class="section section--light start-project-cta" aria-labelledby="start-project-title">
+      <div class="container">
+        <div class="start-project-cta__inner">
+          <div class="start-project-cta__content">
+            <p class="kicker" data-reveal>Planning something new?</p>
+            <h2 class="h2" id="start-project-title" data-reveal style="--i:1">
+              Building a website, digital product, or business system?
+            </h2>
+            <p class="start-project-cta__text" data-reveal style="--i:2">
+              If you're looking to build a website, digital product, or
+              business system, tell us about your project. The Start a Project
+              page is the best way to share detailed requirements.
+            </p>
+          </div>
+
+          <div class="start-project-cta__action" data-reveal style="--i:3">
+            <a href="start-project.html" class="btn btn--solid btn--lg">Start a Project</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ══════════════════════════════════════════════════════
+         CLOSING
+         ══════════════════════════════════════════════════════ -->
+    <section class="section section--emerald contact-closing" aria-labelledby="closing-title">
+      <div class="container contact-closing__inner">
+        <p class="kicker kicker--light" data-reveal>We're here</p>
+        <h2 class="contact-closing__title" id="closing-title" data-reveal style="--i:1">
+          We look forward to hearing from you.
+        </h2>
+        <p class="contact-closing__sub" data-reveal style="--i:2">
+          Whether you have a question, an idea, or a project to discuss — we'd
+          be glad to continue the conversation.
+        </p>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- FOOTER -->
+  <footer class="footer" role="contentinfo">
+    <div class="container footer__grid">
+      <div class="footer__brand">
+        <a class="brand brand--footer" href="index.html" aria-label="Halden Studio — home">
+          <span class="brand__name">Halden Studio</span>
+          <span class="brand__reg">®</span>
+        </a>
+        <p class="footer__desc">
+          Digital business solutions. We build the digital foundation for
+          ambitious businesses — with intention, craftsmanship, and a
+          long-term perspective.
+        </p>
+      </div>
+
+      <nav class="footer__col" aria-label="Footer navigation">
+        <h4 class="footer__heading">Navigate</h4>
+        <ul class="footer__list">
+          <li><a href="index.html">Home</a></li>
+          <li><a href="about.html">About</a></li>
+          <li><a href="services.html">Services</a></li>
+          <li><a href="work.html">Work</a></li>
+          <li><a href="index.html#approach">Approach</a></li>
+          <li><a href="engagement.html">Engagement</a></li>
+          <li><a href="contact.html" aria-current="page">Contact</a></li>
+        </ul>
+      </nav>
+
+      <nav class="footer__col" aria-label="Services navigation">
+        <h4 class="footer__heading">Services</h4>
+        <ul class="footer__list">
+          <li><a href="services.html#websites">Websites</a></li>
+          <li><a href="services.html#web-applications">Web Applications</a></li>
+          <li><a href="services.html#ecommerce">E-commerce</a></li>
+          <li><a href="services.html#business-systems">Business Systems</a></li>
+          <li><a href="services.html#infrastructure">Digital Infrastructure</a></li>
+        </ul>
+      </nav>
+
+      <div class="footer__col">
+        <h4 class="footer__heading">Contact</h4>
+        <ul class="footer__list">
+          <li><a href="mailto:hello@haldenstudio.com">hello@haldenstudio.com</a></li>
+          <li><a href="https://wa.me/10000000000" target="_blank" rel="noopener">WhatsApp</a></li>
+          <li><a href="start-project.html">Start a project</a></li>
+          <li class="footer__muted">Remote — Worldwide</li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="container footer__bottom">
+      <p class="footer__legal">
+        © <span id="year">2025</span> Halden Studio®. All rights reserved.
+      </p>
+      <ul class="footer__legal-links">
+        <li><a href="privacy.html">Privacy Policy</a></li>
+        <li><a href="terms.html">Terms &amp; Conditions</a></li>
+      </ul>
+    </div>
+  </footer>
+
+  <script src="main.js" defer></script>
+  <script src="contact.js" defer></script>
+</body>
+</html>

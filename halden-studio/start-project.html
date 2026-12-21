@@ -1,0 +1,515 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+  <title>Start a Project — Halden Studio®</title>
+  <meta name="description" content="Tell us what you're building. Share your requirements, ambitions, and challenges — Halden Studio will take it from there." />
+  <meta name="theme-color" content="#102B24" />
+  <link rel="canonical" href="https://haldenstudio.com/start-project" />
+
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="Start a Project — Halden Studio®" />
+  <meta property="og:description" content="Tell us what you're building. Every meaningful project begins with a conversation." />
+  <meta property="og:url" content="https://haldenstudio.com/start-project" />
+  <meta property="og:image" content="https://images.unsplash.com/photo-1497366754035-f200968a6e72?auto=format&fit=crop&w=1200&q=80" />
+
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="Start a Project — Halden Studio®" />
+  <meta name="twitter:description" content="Tell us what you're building." />
+
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' fill='%23102B24'/%3E%3Ctext x='16' y='22' font-family='Georgia,serif' font-size='18' fill='%23E9E5DA' text-anchor='middle'%3EH%3C/text%3E%3C/svg%3E" />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Inter:wght@300;400;500;600&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet" />
+
+  <link rel="stylesheet" href="styles.css" />
+  <link rel="stylesheet" href="start-project.css" />
+</head>
+
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <!-- NAVIGATION -->
+  <header class="nav" id="nav" role="banner">
+    <div class="nav__inner">
+      <a class="brand" href="index.html" aria-label="Halden Studio — home">
+        <span class="brand__name">Halden Studio</span>
+        <span class="brand__reg">®</span>
+      </a>
+      <nav class="nav__links" aria-label="Primary">
+        <a href="index.html"          class="nav__link">Home</a>
+        <a href="about.html"          class="nav__link">About</a>
+        <a href="services.html"       class="nav__link">Services</a>
+        <a href="work.html"           class="nav__link">Work</a>
+        <a href="index.html#approach" class="nav__link">Approach</a>
+        <a href="engagement.html"     class="nav__link">Engagement</a>
+        <a href="index.html#contact"  class="nav__link">Contact</a>
+      </nav>
+      <div class="nav__actions">
+        <a href="start-project.html" class="btn btn--solid btn--sm nav__cta is-active" aria-current="page">Start a Project</a>
+        <button class="nav__toggle" id="navToggle" aria-label="Open menu" aria-expanded="false" aria-controls="mobileMenu">
+          <span></span><span></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <div class="drawer" id="mobileMenu" aria-hidden="true">
+    <nav class="drawer__links" aria-label="Mobile">
+      <a href="index.html"          class="drawer__link">Home</a>
+      <a href="about.html"          class="drawer__link">About</a>
+      <a href="services.html"       class="drawer__link">Services</a>
+      <a href="work.html"           class="drawer__link">Work</a>
+      <a href="index.html#approach" class="drawer__link">Approach</a>
+      <a href="engagement.html"     class="drawer__link">Engagement</a>
+      <a href="index.html#contact"  class="drawer__link">Contact</a>
+    </nav>
+    <a href="start-project.html" class="btn btn--solid drawer__cta" aria-current="page">Start a Project</a>
+  </div>
+
+  <main id="main">
+
+    <!-- ══════════════════════════════════════════════════════
+         HERO
+         ══════════════════════════════════════════════════════ -->
+    <section class="section section--dark page-hero" aria-labelledby="page-hero-title">
+      <div class="container">
+        <div class="page-hero__grid">
+          <div class="page-hero__body">
+            <p class="kicker kicker--light" data-reveal>Start a Project</p>
+            <h1 class="page-hero__title" id="page-hero-title" data-reveal style="--i:1">
+              Tell us what you're building.
+            </h1>
+            <p class="page-hero__lead" data-reveal style="--i:2">
+              Every meaningful project begins with a conversation. Share your
+              requirements, ambitions, and challenges. We'll take it from there.
+            </p>
+          </div>
+          <div class="page-hero__media" data-reveal style="--i:3">
+            <img
+              src="https://images.unsplash.com/photo-1497366754035-f200968a6e72?auto=format&fit=crop&w=1400&q=80"
+              alt="Quiet, focused workspace suggesting considered collaboration"
+              fetchpriority="high"
+              decoding="async" />
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ══════════════════════════════════════════════════════
+         PROJECT INQUIRY FORM
+         ══════════════════════════════════════════════════════ -->
+    <section class="section section--light form-section" aria-labelledby="form-title">
+      <div class="container">
+
+        <header class="form-section__header" data-reveal>
+          <p class="kicker">Project inquiry</p>
+          <h2 class="h2" id="form-title">Start the conversation.</h2>
+          <p class="form-section__intro">
+            The more you can share, the more useful our first conversation
+            will be. Fields marked with <span class="form-section__req" aria-hidden="true">*</span>
+            are required.
+          </p>
+        </header>
+
+        <form
+          class="inquiry"
+          data-inquiry-form
+          data-endpoint=""
+          novalidate
+          aria-labelledby="form-title">
+
+          <!-- ─── 01 — ABOUT YOU ─────────────────────────────── -->
+          <fieldset class="form-block" data-reveal>
+            <legend class="form-block__legend">
+              <span class="form-block__num">01</span>
+              <span class="form-block__title">About you</span>
+            </legend>
+
+            <div class="form-grid">
+              <div class="field" data-field>
+                <label class="field__label" for="f-name">
+                  Full name <span class="field__req" aria-hidden="true">*</span>
+                </label>
+                <input
+                  class="field__input"
+                  type="text"
+                  id="f-name"
+                  name="name"
+                  required
+                  aria-required="true"
+                  aria-describedby="f-name-error"
+                  autocomplete="name"
+                  placeholder="e.g. Amina Rashid" />
+                <p class="field__error" id="f-name-error" role="alert" hidden></p>
+              </div>
+
+              <div class="field" data-field>
+                <label class="field__label" for="f-email">
+                  Email address <span class="field__req" aria-hidden="true">*</span>
+                </label>
+                <input
+                  class="field__input"
+                  type="email"
+                  id="f-email"
+                  name="email"
+                  required
+                  aria-required="true"
+                  aria-describedby="f-email-error"
+                  autocomplete="email"
+                  placeholder="you@company.com" />
+                <p class="field__error" id="f-email-error" role="alert" hidden></p>
+              </div>
+
+              <div class="field field--full" data-field>
+                <label class="field__label" for="f-business">
+                  Business or organization name
+                </label>
+                <input
+                  class="field__input"
+                  type="text"
+                  id="f-business"
+                  name="business"
+                  autocomplete="organization"
+                  placeholder="e.g. Northline Studio" />
+              </div>
+
+              <div class="field" data-field>
+                <label class="field__label" for="f-phone">
+                  Phone / WhatsApp number
+                </label>
+                <input
+                  class="field__input"
+                  type="tel"
+                  id="f-phone"
+                  name="phone"
+                  aria-describedby="f-phone-error"
+                  autocomplete="tel"
+                  placeholder="+1 555 010 0000" />
+                <p class="field__error" id="f-phone-error" role="alert" hidden></p>
+              </div>
+
+              <div class="field" data-field>
+                <label class="field__label" for="f-website">
+                  Current website <span class="field__hint-inline">(optional)</span>
+                </label>
+                <input
+                  class="field__input"
+                  type="url"
+                  id="f-website"
+                  name="website"
+                  aria-describedby="f-website-error"
+                  placeholder="https://example.com" />
+                <p class="field__error" id="f-website-error" role="alert" hidden></p>
+              </div>
+            </div>
+          </fieldset>
+
+          <!-- ─── 02 — WHAT DO YOU NEED ──────────────────────── -->
+          <fieldset class="form-block" data-reveal>
+            <legend class="form-block__legend">
+              <span class="form-block__num">02</span>
+              <span class="form-block__title">What do you need?</span>
+            </legend>
+            <p class="form-block__note">
+              Select all that apply. If you're not sure, choose "Not sure yet"
+              and we'll help clarify.
+            </p>
+
+            <div class="type-grid">
+              <label class="type-card">
+                <input type="checkbox" name="type" value="Business Website" />
+                <span class="type-card__inner">
+                  <span class="type-card__check" aria-hidden="true"></span>
+                  <span class="type-card__title">Business Website</span>
+                  <span class="type-card__sub">A professional digital presence</span>
+                </span>
+              </label>
+
+              <label class="type-card">
+                <input type="checkbox" name="type" value="E-commerce Website" />
+                <span class="type-card__inner">
+                  <span class="type-card__check" aria-hidden="true"></span>
+                  <span class="type-card__title">E-commerce Website</span>
+                  <span class="type-card__sub">Sell products online</span>
+                </span>
+              </label>
+
+              <label class="type-card">
+                <input type="checkbox" name="type" value="Web Application" />
+                <span class="type-card__inner">
+                  <span class="type-card__check" aria-hidden="true"></span>
+                  <span class="type-card__title">Web Application</span>
+                  <span class="type-card__sub">Custom functionality</span>
+                </span>
+              </label>
+
+              <label class="type-card">
+                <input type="checkbox" name="type" value="Business Management System" />
+                <span class="type-card__inner">
+                  <span class="type-card__check" aria-hidden="true"></span>
+                  <span class="type-card__title">Business Management System</span>
+                  <span class="type-card__sub">Internal operations, organized</span>
+                </span>
+              </label>
+
+              <label class="type-card">
+                <input type="checkbox" name="type" value="Existing Website Improvement" />
+                <span class="type-card__inner">
+                  <span class="type-card__check" aria-hidden="true"></span>
+                  <span class="type-card__title">Existing Website Improvement</span>
+                  <span class="type-card__sub">Refresh, rebuild, or refocus</span>
+                </span>
+              </label>
+
+              <label class="type-card">
+                <input type="checkbox" name="type" value="Not Sure Yet" />
+                <span class="type-card__inner">
+                  <span class="type-card__check" aria-hidden="true"></span>
+                  <span class="type-card__title">Not Sure Yet</span>
+                  <span class="type-card__sub">Let's discuss it together</span>
+                </span>
+              </label>
+            </div>
+          </fieldset>
+
+          <!-- ─── 03 — TELL US ABOUT YOUR PROJECT ────────────── -->
+          <fieldset class="form-block" data-reveal>
+            <legend class="form-block__legend">
+              <span class="form-block__num">03</span>
+              <span class="form-block__title">Tell us about your project</span>
+            </legend>
+
+            <div class="form-grid">
+              <div class="field field--full" data-field>
+                <label class="field__label" for="f-description">
+                  Project description <span class="field__req" aria-hidden="true">*</span>
+                </label>
+                <textarea
+                  class="field__textarea"
+                  id="f-description"
+                  name="description"
+                  rows="5"
+                  required
+                  aria-required="true"
+                  aria-describedby="f-description-error"
+                  placeholder="What are you building? What should it do, and for whom?"></textarea>
+                <p class="field__error" id="f-description-error" role="alert" hidden></p>
+              </div>
+
+              <div class="field field--full" data-field>
+                <label class="field__label" for="f-objective">
+                  Main business objective
+                </label>
+                <textarea
+                  class="field__textarea"
+                  id="f-objective"
+                  name="objective"
+                  rows="3"
+                  placeholder="What outcome matters most? e.g. "Establish credibility with enterprise clients" or "Reduce manual order handling"."></textarea>
+              </div>
+
+              <div class="field field--full" data-field>
+                <label class="field__label" for="f-features">
+                  Key features or functionality
+                </label>
+                <textarea
+                  class="field__textarea"
+                  id="f-features"
+                  name="features"
+                  rows="3"
+                  placeholder="Anything specific the solution needs to do — forms, integrations, dashboards, payments, etc."></textarea>
+              </div>
+
+              <div class="field field--full" data-field>
+                <label class="field__label" for="f-audience">
+                  Target audience
+                </label>
+                <input
+                  class="field__input"
+                  type="text"
+                  id="f-audience"
+                  name="audience"
+                  placeholder="Who will use this? e.g. prospective customers, internal staff, partner organizations" />
+              </div>
+            </div>
+          </fieldset>
+
+          <!-- ─── 04 — PROJECT CONSIDERATIONS ────────────────── -->
+          <fieldset class="form-block" data-reveal>
+            <legend class="form-block__legend">
+              <span class="form-block__num">04</span>
+              <span class="form-block__title">Project considerations</span>
+            </legend>
+            <p class="form-block__note">
+              These help us understand the scale and timing of the project —
+              nothing here is a commitment.
+            </p>
+
+            <div class="form-grid">
+              <div class="field" data-field>
+                <label class="field__label" for="f-budget">
+                  Estimated budget
+                </label>
+                <select class="field__select" id="f-budget" name="budget">
+                  <option value="">Select a range</option>
+                  <option value="Let's discuss">Let's discuss</option>
+                  <option value="Under $5,000">Under $5,000</option>
+                  <option value="$5,000 — $15,000">$5,000 — $15,000</option>
+                  <option value="$15,000 — $50,000">$15,000 — $50,000</option>
+                  <option value="$50,000+">$50,000+</option>
+                </select>
+              </div>
+
+              <div class="field" data-field>
+                <label class="field__label" for="f-timeline">
+                  Desired timeline
+                </label>
+                <select class="field__select" id="f-timeline" name="timeline">
+                  <option value="">Select a timeline</option>
+                  <option value="Flexible">Flexible</option>
+                  <option value="Within 1 month">Within 1 month</option>
+                  <option value="1–3 months">1–3 months</option>
+                  <option value="3–6 months">3–6 months</option>
+                  <option value="Not decided">Not decided</option>
+                </select>
+              </div>
+
+              <div class="field field--full" data-field>
+                <label class="field__label" for="f-additional">
+                  Additional information
+                </label>
+                <textarea
+                  class="field__textarea"
+                  id="f-additional"
+                  name="additional"
+                  rows="3"
+                  placeholder="Anything else we should know — deadlines, existing systems, references, constraints."></textarea>
+              </div>
+            </div>
+          </fieldset>
+
+          <!-- ─── SUBMIT ─────────────────────────────────────── -->
+          <div class="form-actions" data-reveal>
+            <button type="submit" class="btn btn--solid btn--lg" data-submit>
+              Send Inquiry
+            </button>
+            <p class="form-actions__note">
+              By submitting, you agree to be contacted about your inquiry.
+              Your information is used solely for this purpose.
+            </p>
+          </div>
+
+          <!-- Status panel — populated by JS -->
+          <div class="form-status" data-status role="status" aria-live="polite"></div>
+
+        </form>
+      </div>
+    </section>
+
+    <!-- ══════════════════════════════════════════════════════
+         REASSURANCE — WHAT HAPPENS NEXT
+         ══════════════════════════════════════════════════════ -->
+    <section class="section section--dark reassurance" aria-labelledby="reassurance-title">
+      <div class="container">
+        <header class="section-head section-head--stack">
+          <div>
+            <p class="kicker kicker--light" data-reveal>What happens next</p>
+            <h2 class="h2 h2--light" id="reassurance-title" data-reveal style="--i:1">
+              Three steps, from here.
+            </h2>
+          </div>
+        </header>
+
+        <ol class="reassurance__steps">
+          <li class="reassurance__step" data-reveal>
+            <span class="reassurance__num">01</span>
+            <h3 class="reassurance__step-title">We review your inquiry</h3>
+            <p class="reassurance__step-desc">
+              We read through everything you've shared and understand your
+              context, requirements, and priorities.
+            </p>
+          </li>
+
+          <li class="reassurance__step" data-reveal style="--i:1">
+            <span class="reassurance__num">02</span>
+            <h3 class="reassurance__step-title">We assess your requirements</h3>
+            <p class="reassurance__step-desc">
+              We consider the scope, the right approach, and the appropriate
+              engagement model for the work.
+            </p>
+          </li>
+        </ol>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- FOOTER -->
+  <footer class="footer" role="contentinfo">
+    <div class="container footer__grid">
+      <div class="footer__brand">
+        <a class="brand brand--footer" href="index.html" aria-label="Halden Studio — home">
+          <span class="brand__name">Halden Studio</span>
+          <span class="brand__reg">®</span>
+        </a>
+        <p class="footer__desc">
+          Digital business solutions. We build the digital foundation for
+          ambitious businesses — with intention, craftsmanship, and a
+          long-term perspective.
+        </p>
+      </div>
+
+      <nav class="footer__col" aria-label="Footer navigation">
+        <h4 class="footer__heading">Navigate</h4>
+        <ul class="footer__list">
+          <li><a href="index.html">Home</a></li>
+          <li><a href="about.html">About</a></li>
+          <li><a href="services.html">Services</a></li>
+          <li><a href="work.html">Work</a></li>
+          <li><a href="index.html#approach">Approach</a></li>
+          <li><a href="engagement.html">Engagement</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </nav>
+
+      <nav class="footer__col" aria-label="Services navigation">
+        <h4 class="footer__heading">Services</h4>
+        <ul class="footer__list">
+          <li><a href="services.html#websites">Websites</a></li>
+          <li><a href="services.html#web-applications">Web Applications</a></li>
+          <li><a href="services.html#ecommerce">E-commerce</a></li>
+          <li><a href="services.html#business-systems">Business Systems</a></li>
+          <li><a href="services.html#infrastructure">Digital Infrastructure</a></li>
+        </ul>
+      </nav>
+
+      <div class="footer__col">
+        <h4 class="footer__heading">Contact</h4>
+        <ul class="footer__list">
+          <li><a href="mailto:hello@haldenstudio.com">hello@haldenstudio.com</a></li>
+          <li><a href="https://wa.me/10000000000" target="_blank" rel="noopener">WhatsApp</a></li>
+          <li><a href="start-project.html">Start a project</a></li>
+          <li class="footer__muted">Remote — Worldwide</li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="container footer__bottom">
+      <p class="footer__legal">
+        © <span id="year">2025</span> Halden Studio®. All rights reserved.
+      </p>
+      <ul class="footer__legal-links">
+        <li><a href="privacy.html">Privacy Policy</a></li>
+        <li><a href="terms.html">Terms &amp; Conditions</a></li>
+      </ul>
+    </div>
+  </footer>
+
+  <script src="main.js" defer></script>
+  <script src="start-project.js" defer></script>
+</body>
+</html>

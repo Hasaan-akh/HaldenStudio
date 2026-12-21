@@ -1,0 +1,445 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+  <title>About — Halden Studio®</title>
+  <meta name="description" content="Halden Studio is a digital business solutions company. Learn about our philosophy, principles, and approach to building purposeful digital foundations for ambitious businesses." />
+  <meta name="theme-color" content="#102B24" />
+  <link rel="canonical" href="https://haldenstudio.com/about" />
+
+  <!-- Open Graph -->
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="About — Halden Studio®" />
+  <meta property="og:description" content="Technology should move businesses forward. Learn about Halden Studio's philosophy, principles, and approach." />
+  <meta property="og:url" content="https://haldenstudio.com/about" />
+  <meta property="og:image" content="https://images.unsplash.com/photo-1480714378408-67cf0d13bc1b?auto=format&fit=crop&w=1200&q=80" />
+
+  <!-- Twitter -->
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="About — Halden Studio®" />
+  <meta name="twitter:description" content="Technology should move businesses forward." />
+
+  <!-- Favicon -->
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' fill='%23102B24'/%3E%3Ctext x='16' y='22' font-family='Georgia,serif' font-size='18' fill='%23E9E5DA' text-anchor='middle'%3EH%3C/text%3E%3C/svg%3E" />
+
+  <!-- Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Inter:wght@300;400;500;600&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet" />
+
+  <!-- Styles -->
+  <link rel="stylesheet" href="styles.css" />
+  <link rel="stylesheet" href="about.css" />
+
+  <!-- Structured data -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Organization",
+    "name": "Halden Studio",
+    "url": "https://haldenstudio.com",
+    "description": "Digital business solutions company building the digital foundation for ambitious businesses.",
+    "logo": "https://haldenstudio.com/logo.svg"
+  }
+  </script>
+</head>
+
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <!-- ══════════════════════════════════════════════════════════
+       NAVIGATION (identical structure to homepage)
+       ══════════════════════════════════════════════════════════ -->
+  <header class="nav" id="nav" role="banner">
+    <div class="nav__inner">
+      <a class="brand" href="index.html" aria-label="Halden Studio — home">
+        <span class="brand__name">Halden Studio</span>
+        <span class="brand__reg">®</span>
+      </a>
+
+      <nav class="nav__links" aria-label="Primary">
+        <a href="index.html"          class="nav__link">Home</a>
+        <a href="about.html"          class="nav__link is-active" aria-current="page">About</a>
+        <a href="services.html" class="nav__link">Services</a>
+        <a href="work.html" class="nav__link">Work</a>
+        <a href="index.html#approach" class="nav__link">Approach</a>
+        <a href="engagement.html" class="nav__link">Engagement</a>
+        <a href="index.html#contact"  class="nav__link">Contact</a>
+      </nav>
+
+      <div class="nav__actions">
+        <a href="index.html#contact" class="btn btn--solid btn--sm nav__cta">Start a Project</a>
+        <button class="nav__toggle" id="navToggle" aria-label="Open menu" aria-expanded="false" aria-controls="mobileMenu">
+          <span></span><span></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Mobile drawer -->
+  <div class="drawer" id="mobileMenu" aria-hidden="true">
+    <nav class="drawer__links" aria-label="Mobile">
+      <a href="index.html"          class="drawer__link">Home</a>
+      <a href="about.html"          class="drawer__link" aria-current="page">About</a>
+      <a href="services.html" class="drawer__link">Services</a>
+      <a href="work.html" class="drawer__link">Work</a>
+      <a href="index.html#approach" class="drawer__link">Approach</a>
+      <a href="engagement.html" class="drawer__link">Engagement</a>
+      <a href="index.html#contact"  class="drawer__link">Contact</a>
+    </nav>
+    <a href="index.html#contact" class="btn btn--solid drawer__cta">Start a Project</a>
+  </div>
+
+  <main id="main">
+
+    <!-- ══════════════════════════════════════════════════════════
+         SECTION 01 — PAGE INTRODUCTION
+         ══════════════════════════════════════════════════════════ -->
+    <section class="section section--dark page-hero" aria-labelledby="page-hero-title">
+      <div class="container">
+        <div class="page-hero__grid">
+          <div class="page-hero__body">
+            <p class="kicker kicker--light" data-reveal>About Halden Studio</p>
+            <h1 class="page-hero__title" id="page-hero-title" data-reveal style="--i:1">
+              Technology should move businesses forward.
+            </h1>
+            <p class="page-hero__lead" data-reveal style="--i:2">
+              We bring design, technology, and business thinking together to
+              create digital foundations built around real-world ambitions.
+            </p>
+          </div>
+
+          <div class="page-hero__media" data-reveal style="--i:3">
+            <img
+              src="https://images.unsplash.com/photo-1480714378408-67cf0d13bc1b?auto=format&fit=crop&w=1400&q=80"
+              alt="Modern glass architecture rising against a quiet sky"
+              fetchpriority="high"
+              decoding="async" />
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ══════════════════════════════════════════════════════════
+         SECTION 02 — WHO WE ARE
+         ══════════════════════════════════════════════════════════ -->
+    <section class="section section--light who" aria-labelledby="who-title">
+      <div class="container">
+        <div class="who__grid">
+          <div class="who__body">
+            <p class="kicker" data-reveal>Who we are</p>
+            <h2 class="h2" id="who-title" data-reveal style="--i:1">
+              Built around possibility.
+            </h2>
+
+            <div class="who__copy" data-reveal style="--i:2">
+              <p>
+                Halden Studio is a digital business solutions company. Our work
+                is focused on the digital foundation of a business — the
+                websites, systems, and infrastructure that allow it to operate
+                and grow.
+              </p>
+              <p>
+                Businesses today need more than an online presence. They need
+                digital experiences that communicate credibility, systems that
+                support daily operations, and technology that grows alongside
+                the business.
+              </p>
+              <p>
+                We exist to bridge that gap. Design, development, and business
+                thinking come together into a single, considered practice — one
+                shaped by the specific business in front of us, not by a
+                template.
+              </p>
+            </div>
+          </div>
+
+          <div class="who__media" data-reveal style="--i:2">
+            <figure class="who__figure">
+              <img
+                src="https://images.unsplash.com/photo-1497366811353-6870744d04b2?auto=format&fit=crop&w=1200&q=80"
+                alt="A quiet, light-filled workspace with refined architectural lines"
+                loading="lazy"
+                decoding="async" />
+            </figure>
+            <p class="who__caption">Studio — Design, Development, Direction</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ══════════════════════════════════════════════════════════
+         SECTION 03 — OUR PHILOSOPHY
+         ══════════════════════════════════════════════════════════ -->
+    <section class="section section--dark philosophy" aria-labelledby="philosophy-title">
+      <div class="container">
+        <header class="section-head section-head--stack">
+          <div>
+            <p class="kicker kicker--light" data-reveal>Our philosophy</p>
+            <h2 class="h2 h2--light" id="philosophy-title" data-reveal style="--i:1">
+              Good technology begins with understanding.
+            </h2>
+          </div>
+        </header>
+
+        <div class="philosophy__grid">
+          <article class="philosophy__item" data-reveal>
+            <span class="philosophy__num">01</span>
+            <h3 class="philosophy__title">Purpose before technology</h3>
+            <p class="philosophy__desc">
+              Understand the business problem before deciding what to build.
+              The right solution starts with the right question.
+            </p>
+          </article>
+
+          <article class="philosophy__item" data-reveal style="--i:1">
+            <span class="philosophy__num">02</span>
+            <h3 class="philosophy__title">Design with intention</h3>
+            <p class="philosophy__desc">
+              Every interface, interaction, and experience should have a reason
+              to exist. Clarity and restraint guide the work.
+            </p>
+          </article>
+
+          <article class="philosophy__item" data-reveal style="--i:2">
+            <span class="philosophy__num">03</span>
+            <h3 class="philosophy__title">Built for the bigger picture</h3>
+            <p class="philosophy__desc">
+              Create digital foundations that can evolve alongside the
+              businesses they serve — for the next chapter, not just the next
+              launch.
+            </p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ══════════════════════════════════════════════════════════
+         SECTION 04 — WHAT WE BELIEVE
+         ══════════════════════════════════════════════════════════ -->
+    <section class="section section--light beliefs" aria-labelledby="beliefs-title">
+      <div class="container">
+        <header class="section-head section-head--stack">
+          <div>
+            <p class="kicker" data-reveal>What we believe</p>
+            <h2 class="h2" id="beliefs-title" data-reveal style="--i:1">
+              Principles that shape our work.
+            </h2>
+          </div>
+        </header>
+
+        <div class="principles">
+          <article class="principle" data-reveal>
+            <span class="principle__num">01</span>
+            <h3 class="principle__title">Clarity over complexity</h3>
+            <p class="principle__desc">
+              Solutions should be easy to use, easy to maintain, and clear in
+              purpose. Complexity is a cost, not a feature.
+            </p>
+          </article>
+
+          <article class="principle" data-reveal style="--i:1">
+            <span class="principle__num">02</span>
+            <h3 class="principle__title">Quality over shortcuts</h3>
+            <p class="principle__desc">
+              Details matter. We take the time to build things properly — in
+              design, in code, and in process.
+            </p>
+          </article>
+
+          <article class="principle" data-reveal style="--i:2">
+            <span class="principle__num">03</span>
+            <h3 class="principle__title">Functionality with refinement</h3>
+            <p class="principle__desc">
+              A solution should work well and feel considered. Function and
+              form reinforce each other.
+            </p>
+          </article>
+
+          <article class="principle" data-reveal style="--i:3">
+            <span class="principle__num">04</span>
+            <h3 class="principle__title">Long-term over temporary</h3>
+            <p class="principle__desc">
+              We don't build for the moment. We build for the years ahead —
+              with the next chapter of the business in mind.
+            </p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ══════════════════════════════════════════════════════════
+         SECTION 05 — BEYOND WEBSITES
+         ══════════════════════════════════════════════════════════ -->
+    <section class="section section--dark beyond" aria-labelledby="beyond-title">
+      <div class="container">
+        <header class="section-head section-head--stack">
+          <div>
+            <p class="kicker kicker--light" data-reveal>Beyond websites</p>
+            <h2 class="h2 h2--light" id="beyond-title" data-reveal style="--i:1">
+              From digital presence to business infrastructure.
+            </h2>
+          </div>
+          <p class="section-head__note section-head__note--light" data-reveal style="--i:2">
+            Halden Studio is a digital business solutions company. Our work
+            extends beyond websites into applications, commerce, infrastructure,
+            and integrated systems.
+          </p>
+        </header>
+
+        <ol class="beyond__steps">
+          <li class="beyond__step" data-reveal>
+            <span class="beyond__num">01</span>
+            <h3 class="beyond__title">Establish</h3>
+            <p class="beyond__desc">Professional websites and digital presence.</p>
+          </li>
+          <li class="beyond__step" data-reveal style="--i:1">
+            <span class="beyond__num">02</span>
+            <h3 class="beyond__title">Connect</h3>
+            <p class="beyond__desc">E-commerce and web applications.</p>
+          </li>
+          <li class="beyond__step" data-reveal style="--i:2">
+            <span class="beyond__num">03</span>
+            <h3 class="beyond__title">Operate</h3>
+            <p class="beyond__desc">Business systems and digital workflows.</p>
+          </li>
+          <li class="beyond__step" data-reveal style="--i:3">
+            <span class="beyond__num">04</span>
+            <h3 class="beyond__title">Grow</h3>
+            <p class="beyond__desc">Integrated business infrastructure and operational solutions.</p>
+          </li>
+        </ol>
+
+        <p class="beyond__note" data-reveal>
+          This is our long-term direction. If a capability you need isn't part
+          of our current offering, we'll say so — and where possible, point you
+          toward someone who can help.
+        </p>
+      </div>
+    </section>
+
+    <!-- ══════════════════════════════════════════════════════════
+         SECTION 06 — OUR APPROACH
+         ══════════════════════════════════════════════════════════ -->
+    <section class="section section--light approach-block-section" aria-labelledby="approach-about-title">
+      <div class="container">
+        <div class="approach-block">
+          <div>
+            <p class="kicker" data-reveal>Our approach</p>
+            <h2 class="h2" id="approach-about-title" data-reveal style="--i:1">
+              Thoughtful work. Deliberate execution.
+            </h2>
+          </div>
+
+          <div>
+            <p class="approach-block__copy" data-reveal style="--i:2">
+              Every engagement is approached with the same commitment:
+              understand requirements thoroughly, plan carefully, design
+              purposefully, develop responsibly, and validate the finished
+              experience.
+            </p>
+            <p class="approach-block__copy" data-reveal style="--i:3">
+              Good outcomes come from good process — not from rushing, and not
+              from guesswork. Six deliberate stages carry every project from
+              first conversation to long-term support.
+            </p>
+            <div class="approach-block__cta" data-reveal style="--i:4">
+              <a href="approach.html" class="btn btn--solid">Explore Our Approach</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ══════════════════════════════════════════════════════════
+         SECTION 07 — CLOSING STATEMENT
+         (mirrors the homepage CTA treatment — same class, emerald bg)
+         ══════════════════════════════════════════════════════════ -->
+    <section class="section section--emerald cta-final" aria-labelledby="closing-title">
+      <div class="cta-final__glow" aria-hidden="true"></div>
+      <div class="container cta-final__inner">
+        <p class="kicker kicker--light" data-reveal>Start a conversation</p>
+        <h2 class="cta-final__title" id="closing-title" data-reveal style="--i:1">
+          Ambition deserves a <em>better</em> digital foundation.
+        </h2>
+        <p class="cta-final__sub" data-reveal style="--i:2">
+          Whether establishing something new or improving what already exists,
+          we're here to help turn business ambitions into purposeful digital
+          experiences.
+        </p>
+        <div class="cta-final__actions" data-reveal style="--i:3">
+          <a href="index.html#contact"  class="btn btn--solid btn--lg">Start a Project</a>
+          <a href="index.html#services" class="btn btn--outline btn--outline-light btn--lg">Explore Our Services</a>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- ══════════════════════════════════════════════════════════
+       FOOTER (identical structure to homepage)
+       ══════════════════════════════════════════════════════════ -->
+  <footer class="footer" role="contentinfo">
+    <div class="container footer__grid">
+      <div class="footer__brand">
+        <a class="brand brand--footer" href="index.html" aria-label="Halden Studio — home">
+          <span class="brand__name">Halden Studio</span>
+          <span class="brand__reg">®</span>
+        </a>
+        <p class="footer__desc">
+          Digital business solutions. We build the digital foundation for
+          ambitious businesses — with intention, craftsmanship, and a
+          long-term perspective.
+        </p>
+      </div>
+
+      <nav class="footer__col" aria-label="Footer navigation">
+        <h4 class="footer__heading">Navigate</h4>
+        <ul class="footer__list">
+          <li><a href="index.html">Home</a></li>
+          <li><a href="about.html" aria-current="page">About</a></li>
+          <li><a href="services.html">Services</a></li>
+          <li><a href="work.html">Work</a></li>
+          <li><a href="index.html#approach">Approach</a></li>
+          <li><a href="engagement.html">Engagement</a></li>
+          <li><a href="index.html#contact">Contact</a></li>
+        </ul>
+      </nav>
+
+      <nav class="footer__col" aria-label="Services navigation">
+        <h4 class="footer__heading">Services</h4>
+        <ul class="footer__list">
+          <li><a href="index.html#services">Websites</a></li>
+          <li><a href="index.html#services">Web Applications</a></li>
+          <li><a href="index.html#services">E-commerce</a></li>
+          <li><a href="index.html#services">Business Systems</a></li>
+        </ul>
+      </nav>
+
+      <div class="footer__col">
+        <h4 class="footer__heading">Contact</h4>
+        <ul class="footer__list">
+          <li><a href="mailto:hello@haldenstudio.com">hello@haldenstudio.com</a></li>
+          <li><a href="https://wa.me/10000000000" target="_blank" rel="noopener">WhatsApp</a></li>
+          <li><a href="index.html#contact">Start a project</a></li>
+          <li class="footer__muted">Remote — Worldwide</li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="container footer__bottom">
+      <p class="footer__legal">
+        © <span id="year">2025</span> Halden Studio®. All rights reserved.
+      </p>
+      <ul class="footer__legal-links">
+        <li><a href="privacy.html">Privacy Policy</a></li>
+        <li><a href="terms.html">Terms &amp; Conditions</a></li>
+      </ul>
+    </div>
+  </footer>
+
+  <script src="main.js" defer></script>
+</body>
+</html>

@@ -1,0 +1,482 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+  <title>Halden Studio® — Digital Business Solutions</title>
+  <meta name="description" content="Halden Studio builds the digital foundation for ambitious businesses. Professional websites, custom web applications, e-commerce, and connected business systems." />
+  <meta name="theme-color" content="#102B24" />
+  <link rel="canonical" href="https://haldenstudio.com/" />
+
+  <!-- Open Graph -->
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="Halden Studio® — Digital Business Solutions" />
+  <meta property="og:description" content="Digital experiences. Built with intention. We build the digital foundation for ambitious businesses." />
+  <meta property="og:url" content="https://haldenstudio.com/" />
+  <meta property="og:image" content="https://images.unsplash.com/photo-1487958449943-2429e8be8625?auto=format&fit=crop&w=1200&q=80" />
+
+  <!-- Twitter -->
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="Halden Studio® — Digital Business Solutions" />
+  <meta name="twitter:description" content="Digital experiences. Built with intention." />
+
+  <!-- Favicon (inline SVG placeholder) -->
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' fill='%23102B24'/%3E%3Ctext x='16' y='22' font-family='Georgia,serif' font-size='18' fill='%23E9E5DA' text-anchor='middle'%3EH%3C/text%3E%3C/svg%3E" />
+
+  <!-- Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Inter:wght@300;400;500;600&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet" />
+
+  <link rel="stylesheet" href="styles.css" />
+</head>
+
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <!-- ══════════════════════════════════════════════════════════
+       SECTION 01 — NAVIGATION
+       ══════════════════════════════════════════════════════════ -->
+  <header class="nav" id="nav" role="banner">
+    <div class="nav__inner">
+      <a class="brand" href="#top" aria-label="Halden Studio — home">
+        <span class="brand__name">Halden Studio</span>
+        <span class="brand__reg">®</span>
+      </a>
+
+      <nav class="nav__links" aria-label="Primary">
+        <a href="#top"    class="nav__link" data-spy="top">Home</a>
+        <a href="about.html" class="nav__link">About</a>
+        <a href="services.html" class="nav__link">Services</a>
+        <a href="work.html" class="nav__link">Work</a>
+        <a href="#approach" class="nav__link" data-spy="approach">Approach</a>
+        <a href="engagement.html" class="nav__link">Engagement</a>
+        <a href="#contact" class="nav__link" data-spy="contact">Contact</a>
+      </nav>
+
+      <div class="nav__actions">
+        <a href="#contact" class="btn btn--solid btn--sm nav__cta">Start a Project</a>
+        <button class="nav__toggle" id="navToggle" aria-label="Open menu" aria-expanded="false" aria-controls="mobileMenu">
+          <span></span><span></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Mobile drawer -->
+  <div class="drawer" id="mobileMenu" aria-hidden="true">
+    <nav class="drawer__links" aria-label="Mobile">
+      <a href="#top"       class="drawer__link">Home</a>
+      <a href="#about"     class="drawer__link">About</a>
+      <a href="services.html" class="drawer__link">Services</a>
+      <a href="work.html" class="drawer__link">Work</a>
+      <a href="#approach"  class="drawer__link">Approach</a>
+      <a href="engagement.html" class="drawer__link">Engagement</a>
+      <a href="#contact"   class="drawer__link">Contact</a>
+    </nav>
+    <a href="#contact" class="btn btn--solid drawer__cta">Start a Project</a>
+  </div>
+
+  <main id="main">
+
+    <!-- ══════════════════════════════════════════════════════════
+         SECTION 02 — HERO
+         ══════════════════════════════════════════════════════════ -->
+    <section class="hero" id="top" aria-labelledby="hero-title">
+      <div class="hero__media" aria-hidden="true">
+        <img
+          src="https://images.unsplash.com/photo-1487958449943-2429e8be8625?auto=format&fit=crop&w=2000&q=80"
+          alt=""
+          fetchpriority="high"
+          decoding="async" />
+        <div class="hero__overlay"></div>
+        <div class="hero__vignette"></div>
+      </div>
+
+      <div class="container hero__content">
+        <p class="kicker kicker--light" data-reveal>01 — Digital Business Solutions</p>
+
+        <h1 class="hero__title" id="hero-title" data-reveal style="--i:1">
+          We build the digital foundation for <em>ambitious</em> businesses.
+        </h1>
+
+        <p class="hero__sub" data-reveal style="--i:2">
+          From powerful websites to connected business systems, we turn business ideas
+          into exceptional digital experiences.
+        </p>
+
+        <div class="hero__cta" data-reveal style="--i:3">
+          <a href="#contact" class="btn btn--solid">Start a Project</a>
+          <a href="#work" class="btn btn--outline btn--outline-light">Explore Our Work</a>
+        </div>
+
+        <div class="hero__meta" data-reveal style="--i:4">
+          <span class="hero__meta-item">Digital Experiences — Built with Intention</span>
+          <span class="hero__meta-item hero__meta-item--right">
+            <span class="hero__scroll-cue" aria-hidden="true"></span>
+            Scroll
+          </span>
+        </div>
+      </div>
+    </section>
+
+    <!-- ══════════════════════════════════════════════════════════
+         SECTION 03 — INTRODUCTION
+         ══════════════════════════════════════════════════════════ -->
+    <section class="section section--light intro" id="about" aria-labelledby="intro-title">
+      <div class="container intro__grid">
+        <div class="intro__media" data-reveal>
+          <figure class="intro__figure">
+            <img
+              src="https://images.unsplash.com/photo-1497366216548-37526070297c?auto=format&fit=crop&w=1200&q=80"
+              alt="A refined contemporary workspace with natural light and architectural lines"
+              loading="lazy"
+              decoding="async" />
+          </figure>
+          <p class="intro__caption">Studio — Design, Development, Direction</p>
+        </div>
+
+        <div class="intro__body">
+          <p class="kicker" data-reveal>02 — Introduction</p>
+          <h2 class="h2" id="intro-title" data-reveal style="--i:1">
+            Technology with purpose. Digital experiences with direction.
+          </h2>
+
+          <div class="intro__copy" data-reveal style="--i:2">
+            <p>
+              Halden Studio is a digital business solutions company. We combine
+              design, development, and business-oriented thinking to create digital
+              solutions that serve real business needs — not just aesthetics.
+            </p>
+            <p>
+              Every engagement begins with the same question: what does this
+              business actually need to establish, operate, and grow? The answer
+              shapes everything that follows — the strategy, the structure, and
+              the experience.
+            </p>
+          </div>
+
+          <dl class="intro__facts" data-reveal style="--i:3">
+            <div class="fact">
+              <dt class="fact__label">Focus</dt>
+              <dd class="fact__value">Websites · Applications · Systems</dd>
+            </div>
+            <div class="fact">
+              <dt class="fact__label">Approach</dt>
+              <dd class="fact__value">Strategy-led, built with intention</dd>
+            </div>
+            <div class="fact">
+              <dt class="fact__label">Perspective</dt>
+              <dd class="fact__value">Long-term, infrastructure-minded</dd>
+            </div>
+          </dl>
+        </div>
+      </div>
+    </section>
+
+    <!-- ══════════════════════════════════════════════════════════
+         SECTION 04 — SERVICES
+         ══════════════════════════════════════════════════════════ -->
+    <section class="section section--dark services" id="services" aria-labelledby="services-title">
+      <div class="container">
+        <header class="section-head">
+          <div>
+            <p class="kicker kicker--light" data-reveal>03 — Services</p>
+            <h2 class="h2 h2--light" id="services-title" data-reveal style="--i:1">
+              Solutions designed around your business.
+            </h2>
+          </div>
+          <a href="#contact" class="btn btn--outline btn--outline-light section-head__cta" data-reveal style="--i:2">
+            Explore Our Services
+          </a>
+        </header>
+
+        <div class="services__grid">
+          <article class="service-card service-card--wide" data-reveal>
+            <div class="service-card__top">
+              <span class="service-card__num">01</span>
+              <span class="service-card__icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4"><rect x="3" y="4" width="18" height="14" rx="1.5"/><path d="M3 9h18M8 21h8M12 18v3"/></svg>
+              </span>
+            </div>
+            <h3 class="service-card__title">Websites</h3>
+            <p class="service-card__desc">
+              Professional digital experiences that establish credibility,
+              communicate clearly, and turn visitors into customers.
+            </p>
+            <span class="service-card__arrow" aria-hidden="true">→</span>
+          </article>
+
+          <article class="service-card" data-reveal style="--i:1">
+            <div class="service-card__top">
+              <span class="service-card__num">02</span>
+              <span class="service-card__icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4"><rect x="3" y="3" width="18" height="18" rx="2"/><path d="M3 9h18M9 21V9"/></svg>
+              </span>
+            </div>
+            <h3 class="service-card__title">Web Applications</h3>
+            <p class="service-card__desc">
+              Purpose-built applications that simplify workflows and support
+              day-to-day business operations.
+            </p>
+            <span class="service-card__arrow" aria-hidden="true">→</span>
+          </article>
+
+          <article class="service-card" data-reveal style="--i:2">
+            <div class="service-card__top">
+              <span class="service-card__num">03</span>
+              <span class="service-card__icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4"><path d="M4 7h16l-1.5 12.5a1 1 0 0 1-1 .5h-11a1 1 0 0 1-1-.5L4 7Z"/><path d="M8.5 7a3.5 3.5 0 0 1 7 0"/></svg>
+              </span>
+            </div>
+            <h3 class="service-card__title">E-commerce</h3>
+            <p class="service-card__desc">
+              Digital commerce experiences designed around products, customers,
+              and sustainable business growth.
+            </p>
+            <span class="service-card__arrow" aria-hidden="true">→</span>
+          </article>
+
+          <article class="service-card service-card--wide" data-reveal style="--i:3">
+            <div class="service-card__top">
+              <span class="service-card__num">04</span>
+              <span class="service-card__icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4"><circle cx="12" cy="12" r="3"/><path d="M12 2v3M12 19v3M2 12h3M19 12h3M4.9 4.9l2.1 2.1M17 17l2.1 2.1M19.1 4.9L17 7M7 17l-2.1 2.1"/></svg>
+              </span>
+            </div>
+            <h3 class="service-card__title">Business Systems</h3>
+            <p class="service-card__desc">
+              Connected digital infrastructure that helps businesses manage,
+              coordinate, and develop their operations over time.
+            </p>
+            <span class="service-card__arrow" aria-hidden="true">→</span>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ══════════════════════════════════════════════════════════
+         SECTION 05 — SELECTED WORK
+         ══════════════════════════════════════════════════════════ -->
+    <section class="section section--light work" id="work" aria-labelledby="work-title">
+      <div class="container">
+        <header class="section-head section-head--stack">
+          <div>
+            <p class="kicker" data-reveal>04 — Selected Work</p>
+            <h2 class="h2" id="work-title" data-reveal style="--i:1">
+              Built to make an impression.
+            </h2>
+          </div>
+          <p class="section-head__note" data-reveal style="--i:2">
+            The projects below are <strong>demonstration concepts</strong> illustrating
+            our capabilities. Client work is available on request.
+          </p>
+        </header>
+
+        <div class="work__grid">
+          <article class="work-card" data-reveal>
+            <a href="#contact" class="work-card__link" aria-label="View Atelier — Commerce Concept">
+              <div class="work-card__media">
+                <img
+                  src="https://images.unsplash.com/photo-1511818966892-d7d671e672a2?auto=format&fit=crop&w=1400&q=80"
+                  alt="Editorial architectural photograph — concrete and light"
+                  loading="lazy"
+                  decoding="async" />
+                <span class="work-card__badge">Demonstration Project</span>
+              </div>
+              <div class="work-card__body">
+                <span class="work-card__cat">E-commerce</span>
+                <h3 class="work-card__title">Atelier — Commerce Concept</h3>
+                <p class="work-card__desc">
+                  A considered storefront concept for a design-led brand —
+                  editorial product storytelling paired with a frictionless checkout.
+                </p>
+                <span class="work-card__cta">View concept <span aria-hidden="true">→</span></span>
+              </div>
+            </a>
+          </article>
+
+          <article class="work-card work-card--offset" data-reveal style="--i:1">
+            <a href="#contact" class="work-card__link" aria-label="View Meridian — Operations System">
+              <div class="work-card__media">
+                <img
+                  src="https://images.unsplash.com/photo-1486406146926-c627a92ad1ab?auto=format&fit=crop&w=1400&q=80"
+                  alt="Modern building facade with greenery"
+                  loading="lazy"
+                  decoding="async" />
+                <span class="work-card__badge">Demonstration Project</span>
+              </div>
+              <div class="work-card__body">
+                <span class="work-card__cat">Business System</span>
+                <h3 class="work-card__title">Meridian — Operations System</h3>
+                <p class="work-card__desc">
+                  A unified internal operations concept — projects, clients, and
+                  reporting brought together in one calm, structured interface.
+                </p>
+                <span class="work-card__cta">View concept <span aria-hidden="true">→</span></span>
+              </div>
+            </a>
+          </article>
+
+          <article class="work-card" data-reveal style="--i:2">
+            <a href="#contact" class="work-card__link" aria-label="View Northline — Corporate Website">
+              <div class="work-card__media">
+                <img
+                  src="https://images.unsplash.com/photo-1479839672679-a46483c0e7c8?auto=format&fit=crop&w=1400&q=80"
+                  alt="Sculptural building with vertical rhythm"
+                  loading="lazy"
+                  decoding="async" />
+                <span class="work-card__badge">Demonstration Project</span>
+              </div>
+              <div class="work-card__body">
+                <span class="work-card__cat">Website</span>
+                <h3 class="work-card__title">Northline — Corporate Website</h3>
+                <p class="work-card__desc">
+                  A corporate website concept built for clarity and confidence —
+                  structured narrative, strong typography, and quiet motion.
+                </p>
+                <span class="work-card__cta">View concept <span aria-hidden="true">→</span></span>
+              </div>
+            </a>
+          </article>
+
+          <article class="work-card work-card--offset" data-reveal style="--i:3">
+            <a href="#contact" class="work-card__link" aria-label="View Kestrel — Client Portal">
+              <div class="work-card__media">
+                <img
+                  src="https://images.unsplash.com/photo-1449157291145-7efd050a4d0e?auto=format&fit=crop&w=1400&q=80"
+                  alt="Glass and steel tower under soft light"
+                  loading="lazy"
+                  decoding="async" />
+                <span class="work-card__badge">Demonstration Project</span>
+              </div>
+              <div class="work-card__body">
+                <span class="work-card__cat">Web Application</span>
+                <h3 class="work-card__title">Kestrel — Client Portal</h3>
+                <p class="work-card__desc">
+                  A client-facing portal concept — secure access, clear status,
+                  and direct communication in one refined workspace.
+                </p>
+                <span class="work-card__cta">View concept <span aria-hidden="true">→</span></span>
+              </div>
+            </a>
+          </article>
+        </div>
+
+        <div class="work__footer" data-reveal>
+          <a href="#contact" class="btn btn--solid">View Selected Work</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- ══════════════════════════════════════════════════════════
+         SECTION 06 — OUR APPROACH
+         ══════════════════════════════════════════════════════════ -->
+    <section class="section section--dark approach" id="approach" aria-labelledby="approach-title">
+      <div class="container">
+        <header class="section-head">
+          <div>
+            <p class="kicker kicker--light" data-reveal>05 — Our Approach</p>
+            <h2 class="h2 h2--light" id="approach-title" data-reveal style="--i:1">
+              Thoughtful at every stage.
+            </h2>
+          </div>
+        </header>
+
+        <ol class="process">
+          <li class="process__item" data-reveal>
+            <span class="process__num">01</span>
+            <h3 class="process__title">Discovery</h3>
+            <p class="process__desc">Understand the business, its objectives, and its requirements.</p>
+          </li>
+          <li class="process__item" data-reveal style="--i:1">
+            <span class="process__num">02</span>
+            <h3 class="process__title">Strategy</h3>
+            <p class="process__desc">Define the appropriate digital solution and project direction.</p>
+          </li>
+          <li class="process__item" data-reveal style="--i:2">
+            <span class="process__num">03</span>
+            <h3 class="process__title">Design</h3>
+            <p class="process__desc">Create a purposeful and visually refined experience.</p>
+          </li>
+          <li class="process__item" data-reveal style="--i:3">
+            <span class="process__num">04</span>
+            <h3 class="process__title">Development</h3>
+            <p class="process__desc">Build with modern technologies and reliable architecture.</p>
+          </li>
+          <li class="process__item" data-reveal style="--i:4">
+            <span class="process__num">05</span>
+            <h3 class="process__title">Validation</h3>
+            <p class="process__desc">Test functi</p>
+          </li>
+        </ol>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- FOOTER -->
+  <footer class="footer" role="contentinfo">
+    <div class="container footer__grid">
+      <div class="footer__brand">
+        <a class="brand brand--footer" href="index.html" aria-label="Halden Studio — home">
+          <span class="brand__name">Halden Studio</span>
+          <span class="brand__reg">®</span>
+        </a>
+        <p class="footer__desc">
+          Digital business solutions. We build the digital foundation for
+          ambitious businesses — with intention, craftsmanship, and a
+          long-term perspective.
+        </p>
+      </div>
+
+      <nav class="footer__col" aria-label="Footer navigation">
+        <h4 class="footer__heading">Navigate</h4>
+        <ul class="footer__list">
+          <li><a href="index.html">Home</a></li>
+          <li><a href="about.html">About</a></li>
+          <li><a href="services.html">Services</a></li>
+          <li><a href="work.html">Work</a></li>
+          <li><a href="index.html#approach">Approach</a></li>
+          <li><a href="engagement.html">Engagement</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </nav>
+
+      <nav class="footer__col" aria-label="Services navigation">
+        <h4 class="footer__heading">Services</h4>
+        <ul class="footer__list">
+          <li><a href="services.html#websites">Websites</a></li>
+          <li><a href="services.html#web-applications">Web Applications</a></li>
+          <li><a href="services.html#ecommerce">E-commerce</a></li>
+          <li><a href="services.html#business-systems">Business Systems</a></li>
+          <li><a href="services.html#infrastructure">Digital Infrastructure</a></li>
+        </ul>
+      </nav>
+
+      <div class="footer__col">
+        <h4 class="footer__heading">Contact</h4>
+        <ul class="footer__list">
+          <li><a href="mailto:hello@haldenstudio.com">hello@haldenstudio.com</a></li>
+          <li><a href="https://wa.me/10000000000" target="_blank" rel="noopener">WhatsApp</a></li>
+          <li><a href="start-project.html">Start a project</a></li>
+          <li class="footer__muted">Remote — Worldwide</li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="container footer__bottom">
+      <p class="footer__legal">
+        © <span id="year">2025</span> Halden Studio®. All rights reserved.
+      </p>
+      <ul class="footer__legal-links">
+        <li><a href="privacy.html">Privacy Policy</a></li>
+        <li><a href="terms.html">Terms &amp; Conditions</a></li>
+      </ul>
+    </div>
+  </footer>
+
+  <script src="main.js" defer></script>
+</body>
+</html>
