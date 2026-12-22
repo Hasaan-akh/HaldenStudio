@@ -5,21 +5,27 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
 
   <title>Services — Halden Studio®</title>
-  <meta name="description" content="Websites, web applications, e-commerce, business systems, and digital infrastructure — designed around your business. Halden Studio creates purposeful digital foundations." />
+  <meta name="description" content="Websites, web apps, e-commerce, business systems, logo design, visiting cards, banners, animations, and customized marketing templates from Halden Studio." />
+  <meta name="robots" content="index, follow" />
   <meta name="theme-color" content="#102B24" />
-  <link rel="canonical" href="https://haldenstudio.com/services" />
+  <link rel="canonical" href="https://haldenstudio.com/services.html" />
+  <link rel="manifest" href="manifest.webmanifest" />
 
   <!-- Open Graph -->
   <meta property="og:type" content="website" />
+  <meta property="og:site_name" content="Halden Studio®" />
+  <meta property="og:locale" content="en_US" />
   <meta property="og:title" content="Services — Halden Studio®" />
-  <meta property="og:description" content="Digital solutions, designed around your business. Websites, applications, e-commerce, business systems, and infrastructure." />
-  <meta property="og:url" content="https://haldenstudio.com/services" />
+  <meta property="og:description" content="Websites, applications, e-commerce, business systems, infrastructure, and brand &amp; creative design including logos, visiting cards, banners, animations, and marketing templates." />
+  <meta property="og:url" content="https://haldenstudio.com/services.html" />
   <meta property="og:image" content="https://images.unsplash.com/photo-1524230572899-a752b3835840?auto=format&fit=crop&w=1200&q=80" />
+  <meta property="og:image:alt" content="Halden Studio digital and brand design services" />
 
   <!-- Twitter -->
   <meta name="twitter:card" content="summary_large_image" />
   <meta name="twitter:title" content="Services — Halden Studio®" />
-  <meta name="twitter:description" content="Digital solutions, designed around your business." />
+  <meta name="twitter:description" content="Websites, web apps, business systems, logo design, visiting cards, banners, animations, and customized marketing templates." />
+  <meta name="twitter:image" content="https://images.unsplash.com/photo-1524230572899-a752b3835840?auto=format&fit=crop&w=1200&q=80" />
 
   <!-- Favicon -->
   <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' fill='%23102B24'/%3E%3Ctext x='16' y='22' font-family='Georgia,serif' font-size='18' fill='%23E9E5DA' text-anchor='middle'%3EH%3C/text%3E%3C/svg%3E" />
@@ -30,8 +36,8 @@
   <link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Inter:wght@300;400;500;600&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet" />
 
   <!-- Styles -->
-  <link rel="stylesheet" href="styles.css" />
-  <link rel="stylesheet" href="services.css" />
+  <link rel="stylesheet" href="styles.css?v=2" />
+  <link rel="stylesheet" href="services.css?v=2" />
 
   <!-- Structured data: Organization -->
   <script type="application/ld+json">
@@ -58,6 +64,7 @@
       {"@type":"Question","name":"Can you redesign an existing website?","acceptedAnswer":{"@type":"Answer","text":"Yes. Redesigns are a common part of what we do — whether refreshing an outdated site, restructuring an existing experience, or rebuilding on a new foundation. We review the existing site as part of a discovery conversation."}},
       {"@type":"Question","name":"Do you provide deployment and hosting assistance?","acceptedAnswer":{"@type":"Answer","text":"Yes. We handle deployment as part of the development process and can assist with hosting configuration, domain setup, and the technical infrastructure around a project. The specific scope is agreed as part of the project plan."}},
       {"@type":"Question","name":"Can projects be expanded in the future?","acceptedAnswer":{"@type":"Answer","text":"Yes. We build with a long-term perspective. Solutions are structured to evolve — whether that means adding features, expanding functionality, or integrating new systems as business needs change."}},
+      {"@type":"Question","name":"Do you offer logo design, visiting cards, banners, animations, and marketing templates?","acceptedAnswer":{"@type":"Answer","text":"Yes. Our Brand & Creative Design service covers custom logo design, print-ready visiting cards, digital and print banners, motion graphics and animations, and customized marketing templates for social media, presentations, and campaigns."}},
       {"@type":"Question","name":"How do I start a project?","acceptedAnswer":{"@type":"Answer","text":"The first step is a conversation. Share where your business is going and what you're trying to accomplish. We'll help determine whether a solution makes sense, what it might look like, and how to move forward."}}
     ]
   }
@@ -82,13 +89,13 @@
         <a href="about.html"          class="nav__link">About</a>
         <a href="services.html"       class="nav__link is-active" aria-current="page">Services</a>
         <a href="work.html" class="nav__link">Work</a>
-        <a href="index.html#approach" class="nav__link">Approach</a>
+        <a href="approach.html" class="nav__link">Approach</a>
         <a href="engagement.html" class="nav__link">Engagement</a>
-        <a href="index.html#contact"  class="nav__link">Contact</a>
+        <a href="contact.html"  class="nav__link">Contact</a>
       </nav>
 
       <div class="nav__actions">
-        <a href="index.html#contact" class="btn btn--solid btn--sm nav__cta">Start a Project</a>
+        <a href="start-project.html" class="btn btn--solid btn--sm nav__cta">Start a Project</a>
         <button class="nav__toggle" id="navToggle" aria-label="Open menu" aria-expanded="false" aria-controls="mobileMenu">
           <span></span><span></span>
         </button>
@@ -103,11 +110,11 @@
       <a href="about.html"          class="drawer__link">About</a>
       <a href="services.html"       class="drawer__link" aria-current="page">Services</a>
       <a href="work.html" class="drawer__link">Work</a>
-      <a href="index.html#approach" class="drawer__link">Approach</a>
+      <a href="approach.html" class="drawer__link">Approach</a>
       <a href="engagement.html" class="drawer__link">Engagement</a>
-      <a href="index.html#contact"  class="drawer__link">Contact</a>
+      <a href="contact.html"  class="drawer__link">Contact</a>
     </nav>
-    <a href="index.html#contact" class="btn btn--solid drawer__cta">Start a Project</a>
+    <a href="start-project.html" class="btn btn--solid drawer__cta">Start a Project</a>
   </div>
 
   <main id="main">
@@ -129,7 +136,7 @@
               purpose.
             </p>
             <div class="page-hero__cta" data-reveal style="--i:3">
-              <a href="index.html#contact" class="btn btn--solid">Discuss Your Project</a>
+              <a href="start-project.html" class="btn btn--solid">Discuss Your Project</a>
               <a href="#overview" class="btn btn--outline btn--outline-light">Explore Our Capabilities</a>
             </div>
           </div>
@@ -158,7 +165,7 @@
             </h2>
           </div>
           <p class="section-head__note" data-reveal style="--i:2">
-            Five service categories. Each scoped around the business it
+            Six service categories. Each scoped around the business it
             serves — not the other way around.
           </p>
         </header>
@@ -208,6 +215,15 @@
             </div>
             <span class="overview__arrow" aria-hidden="true">→</span>
           </a>
+
+          <a href="#brand-design" class="overview__item" data-reveal style="--i:5">
+            <span class="overview__num">06</span>
+            <div class="overview__body">
+              <h3 class="overview__title">Brand &amp; Creative Design</h3>
+              <p class="overview__desc">Logo design, visiting cards, banners, animations, and customized marketing templates built for consistent impact.</p>
+            </div>
+            <span class="overview__arrow" aria-hidden="true">→</span>
+          </a>
         </div>
       </div>
     </section>
@@ -253,7 +269,7 @@
             </div>
 
             <div data-reveal style="--i:5">
-              <a href="index.html#contact" class="btn btn--solid">Build Your Website</a>
+              <a href="start-project.html" class="btn btn--solid">Build Your Website</a>
             </div>
           </div>
 
@@ -318,7 +334,7 @@
             </div>
 
             <div data-reveal style="--i:5">
-              <a href="index.html#contact" class="btn btn--solid">Discuss an Application</a>
+              <a href="start-project.html" class="btn btn--solid">Discuss an Application</a>
             </div>
           </div>
 
@@ -366,7 +382,7 @@
             </div>
 
             <div data-reveal style="--i:5">
-              <a href="index.html#contact" class="btn btn--solid">Build Your Store</a>
+              <a href="start-project.html" class="btn btn--solid">Build Your Store</a>
             </div>
           </div>
 
@@ -374,6 +390,173 @@
             <img
               src="https://images.unsplash.com/photo-1556742049-0cfed4f6a45d?auto=format&fit=crop&w=1200&q=80"
               alt="Refined commerce imagery — considered products and packaging"
+              loading="lazy"
+              decoding="async" />
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- ══════════════════════════════════════════════════════════
+         SECTION 06 — BUSINESS SYSTEMS
+         ══════════════════════════════════════════════════════════ -->
+    <section class="section section--light service-section" id="business-systems" aria-labelledby="systems-title">
+      <div class="container">
+        <div class="service-section__grid service-section__grid--balanced-content">
+
+          <div class="service-section__content">
+            <p class="kicker" data-reveal>04 — Business Systems</p>
+            <h2 class="service-section__title" id="systems-title" data-reveal style="--i:1">
+              Connected systems built around how you operate.
+            </h2>
+            <p class="service-section__desc" data-reveal style="--i:2">
+              We design and build internal systems that bring teams, workflows,
+              clients, and operational data together in one structured place.
+            </p>
+
+            <div class="service-section__block" data-reveal style="--i:3">
+              <h3 class="service-section__block-title">Capabilities</h3>
+              <ul class="service-capabilities">
+                <li>Operations dashboards</li>
+                <li>Client &amp; partner portals</li>
+                <li>CRM &amp; pipeline workflows</li>
+                <li>Inventory &amp; order tracking</li>
+                <li>Reporting &amp; analytics views</li>
+                <li>Third-party API integrations</li>
+              </ul>
+            </div>
+
+            <div class="service-value" data-reveal style="--i:4">
+              <p class="service-value__label">Business value</p>
+              <p class="service-value__text">
+                Replace scattered spreadsheets and disconnected tools with a
+                reliable system that supports day-to-day growth.
+              </p>
+            </div>
+
+            <div data-reveal style="--i:5">
+              <a href="start-project.html" class="btn btn--solid">Discuss a System</a>
+            </div>
+          </div>
+
+          <div class="service-section__media" data-reveal style="--i:2">
+            <img
+              src="https://images.unsplash.com/photo-1454165804606-c3d57bc86b40?auto=format&fit=crop&w=1400&q=80"
+              alt="Structured workspace representing connected business operations"
+              loading="lazy"
+              decoding="async" />
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- ══════════════════════════════════════════════════════════
+         SECTION 07 — DIGITAL INFRASTRUCTURE
+         ══════════════════════════════════════════════════════════ -->
+    <section class="section section--dark service-section" id="infrastructure" aria-labelledby="infrastructure-title">
+      <div class="container">
+        <div class="service-section__grid service-section__grid--image-large-right">
+
+          <div class="service-section__content">
+            <p class="kicker kicker--light" data-reveal>05 — Digital Infrastructure</p>
+            <h2 class="service-section__title" id="infrastructure-title" data-reveal style="--i:1">
+              Reliable foundations built to last.
+            </h2>
+            <p class="service-section__desc" data-reveal style="--i:2">
+              We establish the technical foundations that keep websites,
+              applications, and connected tools fast, maintainable, and secure
+              as your business evolves.
+            </p>
+
+            <div class="service-section__block" data-reveal style="--i:3">
+              <h3 class="service-section__block-title">Capabilities</h3>
+              <ul class="service-capabilities">
+                <li>Architecture planning</li>
+                <li>Hosting &amp; deployment setup</li>
+                <li>Performance optimization</li>
+                <li>Security hardening basics</li>
+                <li>Maintenance &amp; technical support</li>
+                <li>Scalable documentation &amp; handover</li>
+              </ul>
+            </div>
+
+            <div class="service-value" data-reveal style="--i:4">
+              <p class="service-value__label">Business value</p>
+              <p class="service-value__text">
+                Operate with confidence on a dependable digital foundation that
+                reduces friction and prepares your business for what comes next.
+              </p>
+            </div>
+
+            <div data-reveal style="--i:5">
+              <a href="start-project.html" class="btn btn--solid">Plan Your Foundation</a>
+            </div>
+          </div>
+
+          <div class="service-section__media" data-reveal style="--i:2">
+            <img
+              src="https://images.unsplash.com/photo-1504384308090-c894fdcc538d?auto=format&fit=crop&w=1200&q=80"
+              alt="Modern technical environment symbolizing dependable digital infrastructure"
+              loading="lazy"
+              decoding="async" />
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- ══════════════════════════════════════════════════════════
+         SECTION 08 — BRAND & CREATIVE DESIGN
+         ══════════════════════════════════════════════════════════ -->
+    <section class="section section--light service-section" id="brand-design" aria-labelledby="brand-design-title">
+      <div class="container">
+        <div class="service-section__grid service-section__grid--balanced-image">
+
+          <div class="service-section__content">
+            <p class="kicker" data-reveal>06 — Brand &amp; Creative Design</p>
+            <h2 class="service-section__title" id="brand-design-title" data-reveal style="--i:1">
+              Visual identity that earns attention everywhere.
+            </h2>
+            <p class="service-section__desc" data-reveal style="--i:2">
+              Beyond websites and software, we craft the brand and marketing
+              assets your business uses every day — consistent, memorable, and
+              ready for both print and screen.
+            </p>
+
+            <div class="service-section__block" data-reveal style="--i:3">
+              <h3 class="service-section__block-title">Capabilities</h3>
+              <ul class="service-capabilities">
+                <li>Custom logo design &amp; brand marks</li>
+                <li>Print-ready visiting cards</li>
+                <li>Web, social &amp; event banners</li>
+                <li>Motion graphics &amp; logo animations</li>
+                <li>Customized marketing templates</li>
+                <li>Social media &amp; campaign kits</li>
+                <li>Pitch decks, flyers &amp; brochures</li>
+                <li>Brand colour &amp; typography guides</li>
+              </ul>
+            </div>
+
+            <div class="service-value" data-reveal style="--i:4">
+              <p class="service-value__label">Business value</p>
+              <p class="service-value__text">
+                Present one sharp, unified identity across business cards,
+                digital campaigns, presentations, and your website — starting
+                from accessible creative design packages.
+              </p>
+            </div>
+
+            <div data-reveal style="--i:5">
+              <a href="start-project.html" class="btn btn--solid">Discuss Branding &amp; Design</a>
+            </div>
+          </div>
+
+          <div class="service-section__media" data-reveal style="--i:2">
+            <img
+              src="https://images.unsplash.com/photo-1545324418-cc1a3fa10c00?auto=format&fit=crop&w=1200&q=80"
+              alt="Clean modern composition representing brand and creative design assets"
               loading="lazy"
               decoding="async" />
           </div>
@@ -394,7 +577,7 @@
         </a>
         <p class="footer__desc">
           Digital business solutions. We build the digital foundation for
-          ambitious businesses — with intention, craftsmanship, and a
+          ambitious businesses with intention, craftsmanship, and a
           long-term perspective.
         </p>
       </div>
@@ -406,7 +589,7 @@
           <li><a href="about.html">About</a></li>
           <li><a href="services.html">Services</a></li>
           <li><a href="work.html">Work</a></li>
-          <li><a href="index.html#approach">Approach</a></li>
+          <li><a href="approach.html">Approach</a></li>
           <li><a href="engagement.html">Engagement</a></li>
           <li><a href="contact.html">Contact</a></li>
         </ul>
@@ -414,19 +597,20 @@
 
       <nav class="footer__col" aria-label="Services navigation">
         <h4 class="footer__heading">Services</h4>
-        <ul class="footer__list">
+                <ul class="footer__list">
           <li><a href="services.html#websites">Websites</a></li>
           <li><a href="services.html#web-applications">Web Applications</a></li>
           <li><a href="services.html#ecommerce">E-commerce</a></li>
           <li><a href="services.html#business-systems">Business Systems</a></li>
           <li><a href="services.html#infrastructure">Digital Infrastructure</a></li>
+          <li><a href="services.html#brand-design">Brand &amp; Creative Design</a></li>
         </ul>
       </nav>
 
       <div class="footer__col">
         <h4 class="footer__heading">Contact</h4>
         <ul class="footer__list">
-          <li><a href="mailto:hello@haldenstudio.com">hello@haldenstudio.com</a></li>
+          <li><a href="mailto:haldenstudio.akh@gmail.com">haldenstudio.akh@gmail.com</a></li>
           <li><a href="https://wa.me/10000000000" target="_blank" rel="noopener">WhatsApp</a></li>
           <li><a href="start-project.html">Start a project</a></li>
           <li class="footer__muted">Remote — Worldwide</li>

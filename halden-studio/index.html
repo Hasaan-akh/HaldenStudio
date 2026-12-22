@@ -4,22 +4,28 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
 
-  <title>Halden Studio® — Digital Business Solutions</title>
-  <meta name="description" content="Halden Studio builds the digital foundation for ambitious businesses. Professional websites, custom web applications, e-commerce, and connected business systems." />
+  <title>Halden Studio® — Web, Brand &amp; Creative Design</title>
+  <meta name="description" content="Halden Studio builds websites, web apps, e-commerce, business systems, logo design, visiting cards, banners, animations, and custom marketing templates." />
+  <meta name="robots" content="index, follow" />
   <meta name="theme-color" content="#102B24" />
   <link rel="canonical" href="https://haldenstudio.com/" />
+  <link rel="manifest" href="manifest.webmanifest" />
 
   <!-- Open Graph -->
   <meta property="og:type" content="website" />
-  <meta property="og:title" content="Halden Studio® — Digital Business Solutions" />
-  <meta property="og:description" content="Digital experiences. Built with intention. We build the digital foundation for ambitious businesses." />
+  <meta property="og:site_name" content="Halden Studio®" />
+  <meta property="og:locale" content="en_US" />
+  <meta property="og:title" content="Halden Studio® — Web, Brand &amp; Creative Design" />
+  <meta property="og:description" content="Digital foundations and creative branding: websites, web apps, e-commerce, business systems, logos, visiting cards, banners, animations, and marketing templates." />
   <meta property="og:url" content="https://haldenstudio.com/" />
   <meta property="og:image" content="https://images.unsplash.com/photo-1487958449943-2429e8be8625?auto=format&fit=crop&w=1200&q=80" />
+  <meta property="og:image:alt" content="Architectural building representing Halden Studio digital craftsmanship" />
 
   <!-- Twitter -->
   <meta name="twitter:card" content="summary_large_image" />
-  <meta name="twitter:title" content="Halden Studio® — Digital Business Solutions" />
-  <meta name="twitter:description" content="Digital experiences. Built with intention." />
+  <meta name="twitter:title" content="Halden Studio® — Web, Brand &amp; Creative Design" />
+  <meta name="twitter:description" content="Websites, web apps, business systems, logo design, visiting cards, banners, animations, and customized marketing templates." />
+  <meta name="twitter:image" content="https://images.unsplash.com/photo-1487958449943-2429e8be8625?auto=format&fit=crop&w=1200&q=80" />
 
   <!-- Favicon (inline SVG placeholder) -->
   <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' fill='%23102B24'/%3E%3Ctext x='16' y='22' font-family='Georgia,serif' font-size='18' fill='%23E9E5DA' text-anchor='middle'%3EH%3C/text%3E%3C/svg%3E" />
@@ -30,6 +36,41 @@
   <link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Inter:wght@300;400;500;600&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet" />
 
   <link rel="stylesheet" href="styles.css" />
+
+  <!-- Structured Data: ProfessionalService & WebSite -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "ProfessionalService",
+        "name": "Halden Studio",
+        "url": "https://haldenstudio.com/",
+        "email": "haldenstudio.akh@gmail.com",
+        "description": "Digital business solutions and creative design studio offering websites, web applications, e-commerce, business systems, logo design, visiting cards, banners, animations, and customized marketing templates.",
+        "areaServed": "Worldwide",
+        "image": "https://images.unsplash.com/photo-1487958449943-2429e8be8625?auto=format&fit=crop&w=1200&q=80",
+        "hasOfferCatalog": {
+          "@type": "OfferCatalog",
+          "name": "Halden Studio Services",
+          "itemListElement": [
+            { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Websites" } },
+            { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Web Applications" } },
+            { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "E-commerce" } },
+            { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Business Systems" } },
+            { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Digital Infrastructure" } },
+            { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Brand & Creative Design (Logo Design, Visiting Cards, Banners, Animations, Customized Marketing Templates)" } }
+          ]
+        }
+      },
+      {
+        "@type": "WebSite",
+        "name": "Halden Studio",
+        "url": "https://haldenstudio.com/"
+      }
+    ]
+  }
+  </script>
 </head>
 
 <body>
@@ -50,13 +91,13 @@
         <a href="about.html" class="nav__link">About</a>
         <a href="services.html" class="nav__link">Services</a>
         <a href="work.html" class="nav__link">Work</a>
-        <a href="#approach" class="nav__link" data-spy="approach">Approach</a>
+        <a href="approach.html" class="nav__link">Approach</a>
         <a href="engagement.html" class="nav__link">Engagement</a>
-        <a href="#contact" class="nav__link" data-spy="contact">Contact</a>
+        <a href="contact.html" class="nav__link">Contact</a>
       </nav>
 
       <div class="nav__actions">
-        <a href="#contact" class="btn btn--solid btn--sm nav__cta">Start a Project</a>
+        <a href="start-project.html" class="btn btn--solid btn--sm nav__cta">Start a Project</a>
         <button class="nav__toggle" id="navToggle" aria-label="Open menu" aria-expanded="false" aria-controls="mobileMenu">
           <span></span><span></span>
         </button>
@@ -71,11 +112,11 @@
       <a href="#about"     class="drawer__link">About</a>
       <a href="services.html" class="drawer__link">Services</a>
       <a href="work.html" class="drawer__link">Work</a>
-      <a href="#approach"  class="drawer__link">Approach</a>
+      <a href="approach.html"  class="drawer__link">Approach</a>
       <a href="engagement.html" class="drawer__link">Engagement</a>
-      <a href="#contact"   class="drawer__link">Contact</a>
+      <a href="contact.html"   class="drawer__link">Contact</a>
     </nav>
-    <a href="#contact" class="btn btn--solid drawer__cta">Start a Project</a>
+    <a href="start-project.html" class="btn btn--solid drawer__cta">Start a Project</a>
   </div>
 
   <main id="main">
@@ -95,8 +136,6 @@
       </div>
 
       <div class="container hero__content">
-        <p class="kicker kicker--light" data-reveal>01 — Digital Business Solutions</p>
-
         <h1 class="hero__title" id="hero-title" data-reveal style="--i:1">
           We build the digital foundation for <em>ambitious</em> businesses.
         </h1>
@@ -107,8 +146,8 @@
         </p>
 
         <div class="hero__cta" data-reveal style="--i:3">
-          <a href="#contact" class="btn btn--solid">Start a Project</a>
-          <a href="#work" class="btn btn--outline btn--outline-light">Explore Our Work</a>
+          <a href="start-project.html" class="btn btn--solid">Start a Project</a>
+          <a href="work.html" class="btn btn--outline btn--outline-light">Explore Our Work</a>
         </div>
 
         <div class="hero__meta" data-reveal style="--i:4">
@@ -138,7 +177,6 @@
         </div>
 
         <div class="intro__body">
-          <p class="kicker" data-reveal>02 — Introduction</p>
           <h2 class="h2" id="intro-title" data-reveal style="--i:1">
             Technology with purpose. Digital experiences with direction.
           </h2>
@@ -182,12 +220,11 @@
       <div class="container">
         <header class="section-head">
           <div>
-            <p class="kicker kicker--light" data-reveal>03 — Services</p>
             <h2 class="h2 h2--light" id="services-title" data-reveal style="--i:1">
               Solutions designed around your business.
             </h2>
           </div>
-          <a href="#contact" class="btn btn--outline btn--outline-light section-head__cta" data-reveal style="--i:2">
+          <a href="services.html" class="btn btn--outline btn--outline-light section-head__cta" data-reveal style="--i:2">
             Explore Our Services
           </a>
         </header>
@@ -252,6 +289,22 @@
             </p>
             <span class="service-card__arrow" aria-hidden="true">→</span>
           </article>
+
+          <article class="service-card service-card--full" data-reveal style="--i:4">
+            <div class="service-card__top">
+              <span class="service-card__num">05</span>
+              <span class="service-card__icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4"><path d="M12 19l7-7 3 3-7 7-3-3Z"/><path d="M18 13l-1.5-7.5L2 2l3.5 14.5L13 18l5-5Z"/><path d="M2 2l7.586 7.586"/><circle cx="11" cy="11" r="2"/></svg>
+              </span>
+            </div>
+            <h3 class="service-card__title">Brand &amp; Creative Design</h3>
+            <p class="service-card__desc">
+              Logo design, visiting cards, banners, animations, and customized
+              marketing templates crafted to give your business a sharp, cohesive
+              visual identity across print and digital channels.
+            </p>
+            <span class="service-card__arrow" aria-hidden="true">→</span>
+          </article>
         </div>
       </div>
     </section>
@@ -263,7 +316,6 @@
       <div class="container">
         <header class="section-head section-head--stack">
           <div>
-            <p class="kicker" data-reveal>04 — Selected Work</p>
             <h2 class="h2" id="work-title" data-reveal style="--i:1">
               Built to make an impression.
             </h2>
@@ -276,7 +328,7 @@
 
         <div class="work__grid">
           <article class="work-card" data-reveal>
-            <a href="#contact" class="work-card__link" aria-label="View Atelier — Commerce Concept">
+            <a href="case-study.html?project=atelier-commerce" class="work-card__link" aria-label="View Atelier — Commerce Concept">
               <div class="work-card__media">
                 <img
                   src="https://images.unsplash.com/photo-1511818966892-d7d671e672a2?auto=format&fit=crop&w=1400&q=80"
@@ -289,8 +341,8 @@
                 <span class="work-card__cat">E-commerce</span>
                 <h3 class="work-card__title">Atelier — Commerce Concept</h3>
                 <p class="work-card__desc">
-                  A considered storefront concept for a design-led brand —
-                  editorial product storytelling paired with a frictionless checkout.
+                  A considered storefront concept for a design-led brand.
+                  Editorial product storytelling paired with a frictionless checkout.
                 </p>
                 <span class="work-card__cta">View concept <span aria-hidden="true">→</span></span>
               </div>
@@ -298,7 +350,7 @@
           </article>
 
           <article class="work-card work-card--offset" data-reveal style="--i:1">
-            <a href="#contact" class="work-card__link" aria-label="View Meridian — Operations System">
+            <a href="case-study.html?project=meridian-systems" class="work-card__link" aria-label="View Meridian — Operations System">
               <div class="work-card__media">
                 <img
                   src="https://images.unsplash.com/photo-1486406146926-c627a92ad1ab?auto=format&fit=crop&w=1400&q=80"
@@ -311,7 +363,7 @@
                 <span class="work-card__cat">Business System</span>
                 <h3 class="work-card__title">Meridian — Operations System</h3>
                 <p class="work-card__desc">
-                  A unified internal operations concept — projects, clients, and
+                  A unified internal operations concept. Projects, clients, and
                   reporting brought together in one calm, structured interface.
                 </p>
                 <span class="work-card__cta">View concept <span aria-hidden="true">→</span></span>
@@ -320,7 +372,7 @@
           </article>
 
           <article class="work-card" data-reveal style="--i:2">
-            <a href="#contact" class="work-card__link" aria-label="View Northline — Corporate Website">
+            <a href="case-study.html?project=northline-corporate" class="work-card__link" aria-label="View Northline — Corporate Website">
               <div class="work-card__media">
                 <img
                   src="https://images.unsplash.com/photo-1479839672679-a46483c0e7c8?auto=format&fit=crop&w=1400&q=80"
@@ -333,8 +385,8 @@
                 <span class="work-card__cat">Website</span>
                 <h3 class="work-card__title">Northline — Corporate Website</h3>
                 <p class="work-card__desc">
-                  A corporate website concept built for clarity and confidence —
-                  structured narrative, strong typography, and quiet motion.
+                  A corporate website concept built for clarity and confidence.
+                  Structured narrative, strong typography, and quiet motion.
                 </p>
                 <span class="work-card__cta">View concept <span aria-hidden="true">→</span></span>
               </div>
@@ -342,7 +394,7 @@
           </article>
 
           <article class="work-card work-card--offset" data-reveal style="--i:3">
-            <a href="#contact" class="work-card__link" aria-label="View Kestrel — Client Portal">
+            <a href="case-study.html?project=kestrel-portal" class="work-card__link" aria-label="View Kestrel — Client Portal">
               <div class="work-card__media">
                 <img
                   src="https://images.unsplash.com/photo-1449157291145-7efd050a4d0e?auto=format&fit=crop&w=1400&q=80"
@@ -355,7 +407,7 @@
                 <span class="work-card__cat">Web Application</span>
                 <h3 class="work-card__title">Kestrel — Client Portal</h3>
                 <p class="work-card__desc">
-                  A client-facing portal concept — secure access, clear status,
+                  A client-facing portal concept. Secure access, clear status,
                   and direct communication in one refined workspace.
                 </p>
                 <span class="work-card__cta">View concept <span aria-hidden="true">→</span></span>
@@ -365,7 +417,7 @@
         </div>
 
         <div class="work__footer" data-reveal>
-          <a href="#contact" class="btn btn--solid">View Selected Work</a>
+          <a href="work.html" class="btn btn--solid">View Selected Work</a>
         </div>
       </div>
     </section>
@@ -377,7 +429,6 @@
       <div class="container">
         <header class="section-head">
           <div>
-            <p class="kicker kicker--light" data-reveal>05 — Our Approach</p>
             <h2 class="h2 h2--light" id="approach-title" data-reveal style="--i:1">
               Thoughtful at every stage.
             </h2>
@@ -405,11 +456,6 @@
             <h3 class="process__title">Development</h3>
             <p class="process__desc">Build with modern technologies and reliable architecture.</p>
           </li>
-          <li class="process__item" data-reveal style="--i:4">
-            <span class="process__num">05</span>
-            <h3 class="process__title">Validation</h3>
-            <p class="process__desc">Test functi</p>
-          </li>
         </ol>
       </div>
     </section>
@@ -426,7 +472,7 @@
         </a>
         <p class="footer__desc">
           Digital business solutions. We build the digital foundation for
-          ambitious businesses — with intention, craftsmanship, and a
+          ambitious businesses with intention, craftsmanship, and a
           long-term perspective.
         </p>
       </div>
@@ -438,7 +484,7 @@
           <li><a href="about.html">About</a></li>
           <li><a href="services.html">Services</a></li>
           <li><a href="work.html">Work</a></li>
-          <li><a href="index.html#approach">Approach</a></li>
+          <li><a href="approach.html">Approach</a></li>
           <li><a href="engagement.html">Engagement</a></li>
           <li><a href="contact.html">Contact</a></li>
         </ul>
@@ -446,19 +492,20 @@
 
       <nav class="footer__col" aria-label="Services navigation">
         <h4 class="footer__heading">Services</h4>
-        <ul class="footer__list">
+                <ul class="footer__list">
           <li><a href="services.html#websites">Websites</a></li>
           <li><a href="services.html#web-applications">Web Applications</a></li>
           <li><a href="services.html#ecommerce">E-commerce</a></li>
           <li><a href="services.html#business-systems">Business Systems</a></li>
           <li><a href="services.html#infrastructure">Digital Infrastructure</a></li>
+          <li><a href="services.html#brand-design">Brand &amp; Creative Design</a></li>
         </ul>
       </nav>
 
       <div class="footer__col">
         <h4 class="footer__heading">Contact</h4>
         <ul class="footer__list">
-          <li><a href="mailto:hello@haldenstudio.com">hello@haldenstudio.com</a></li>
+          <li><a href="mailto:haldenstudio.akh@gmail.com">haldenstudio.akh@gmail.com</a></li>
           <li><a href="https://wa.me/10000000000" target="_blank" rel="noopener">WhatsApp</a></li>
           <li><a href="start-project.html">Start a project</a></li>
           <li class="footer__muted">Remote — Worldwide</li>

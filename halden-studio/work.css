@@ -305,4 +305,29 @@
   font-size: 0.98rem;
   line-height: 1.65;
   color: var(--ivory-dim);
-  margin
+  margin: 0;
+}
+.featured__meta {
+  display: grid;
+  grid-template-columns: auto 1fr;
+  gap: 0.5rem 1.25rem;
+  margin: 0;
+  font-size: 0.9rem;
+}
+.featured__meta dt {
+  font-family: var(--ff-mono);
+  font-size: 0.66rem;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: var(--ivory-mute);
+}
+.featured__meta dd {
+  margin: 0;
+  color: var(--ivory);
+}
+@media (min-width: 820px) {
+  .featured__details {
+    grid-template-columns: repeat(3, 1fr);
+    gap: 2.5rem;
+  }
+}

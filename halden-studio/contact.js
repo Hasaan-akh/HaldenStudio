@@ -17,7 +17,13 @@
   const submitBtn = form.querySelector('[data-submit]');
   const endpoint = (form.dataset.endpoint || '').trim();
 
-  const FALLBACK_EMAIL = 'hello@haldenstudio.com';
+  const FALLBACK_EMAIL = 'haldenstudio.akh@gmail.com';
+
+  function escapeHtml(str) {
+    return String(str).replace(/[&<>"']/g, (ch) => (
+      { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[ch]
+    ));
+  }
 
   /* ── Validation helpers ──────────────────────────────────── */
 
@@ -105,7 +111,7 @@
 
   /* ── Mailto builder ──────────────────────────────────────── */
 
-  function buildMailto(data) {
+  function buildEmailParts(data) {
     const subject = data.subject
       ? `${data.subject} — ${data.reason || 'General inquiry'}`
       : `Contact form — ${data.reason || 'General inquiry'}`;
@@ -123,17 +129,34 @@
     lines.push('Message:');
     lines.push(data.message);
     lines.push('');
-    lines.push('— Sent via the Halden Studio contact form');
+    lines.push('Sent via the Halden Studio contact form');
 
-    const subjectEncoded = encodeURIComponent(subject);
-    const bodyEncoded = encodeURIComponent(lines.join('\r\n'));
-    return `mailto:${FALLBACK_EMAIL}?subject=${subjectEncoded}&body=${bodyEncoded}`;
+    return {
+      subject,
+      bodyText: lines.join('\n'),
+      toEncoded: encodeURIComponent(FALLBACK_EMAIL),
+      subjectEncoded: encodeURIComponent(subject),
+      bodyEncoded: encodeURIComponent(lines.join('\r\n')),
+    };
   }
 
-  function buildPlainText(data) {
-    const mailto = buildMailto(data);
-    const bodyPart = mailto.split('body=')[1] || '';
-    return decodeURIComponent(bodyPart).replace(/\r\n/g, '\n');
+  function detectEmailProvider(email) {
+    const domain = (email || '').split('@')[1]?.toLowerCase().trim() || '';
+    if (domain === 'gmail.com' || domain === 'googlemail.com') return 'gmail';
+    if (domain === 'yahoo.com' || domain === 'ymail.com' || domain === 'rocketmail.com' || domain.startsWith('yahoo.')) return 'yahoo';
+    if (domain === 'outlook.com' || domain === 'hotmail.com' || domain === 'live.com' || domain === 'msn.com') return 'outlook';
+    return 'mailto';
+  }
+
+  function buildProviderLinks(data) {
+    const parts = buildEmailParts(data);
+    return {
+      gmail: `https://mail.google.com/mail/?view=cm&fs=1&to=${parts.toEncoded}&su=${parts.subjectEncoded}&body=${parts.bodyEncoded}`,
+      yahoo: `https://compose.mail.yahoo.com/?to=${parts.toEncoded}&subject=${parts.subjectEncoded}&body=${parts.bodyEncoded}`,
+      outlook: `https://outlook.live.com/mail/0/deeplink/compose?to=${parts.toEncoded}&subject=${parts.subjectEncoded}&body=${parts.bodyEncoded}`,
+      mailto: `mailto:${FALLBACK_EMAIL}?subject=${parts.subjectEncoded}&body=${parts.bodyEncoded}`,
+      bodyText: parts.bodyText,
+    };
   }
 
   /* ── Status panel rendering ──────────────────────────────── */
@@ -159,31 +182,51 @@
   }
 
   function showReadyToSend(data) {
-    const mailtoHref = buildMailto(data);
+    const links = buildProviderLinks(data);
+    const preferred = detectEmailProvider(data.email);
+
+    const providers = [
+      { id: 'gmail',   label: 'Open in Gmail',      href: links.gmail,   external: true },
+      { id: 'outlook', label: 'Open in Outlook',    href: links.outlook, external: true },
+      { id: 'yahoo',   label: 'Open in Yahoo Mail', href: links.yahoo,   external: true },
+      { id: 'mailto',  label: 'Default Email App',  href: links.mailto,  external: false },
+    ];
+
+    providers.sort((a, b) => (a.id === preferred ? -1 : b.id === preferred ? 1 : 0));
+
+    const providerButtonsHtml = providers
+      .map((p) => {
+        const cls = p.id === preferred ? 'btn btn--solid' : 'btn btn--outline';
+        const attrs = p.external ? ' target="_blank" rel="noopener noreferrer"' : '';
+        return `<a href="${escapeHtml(p.href)}" class="${cls}"${attrs}>${escapeHtml(p.label)}</a>`;
+      })
+      .join('\n        ');
+
+    const safeEmail = escapeHtml(FALLBACK_EMAIL);
 
     renderPanel({
       variant: 'info',
-      icon: 'Note',
+      icon: 'Ready',
       title: 'Your message is ready to send',
       bodyHtml:
-        `This form isn’t connected to a submission service yet — so we’ve ` +
-        `prepared your message and given you two ways to send it. ` +
-        `<strong>Nothing has been sent automatically.</strong>`,
+        `Choose your email service below to open your pre-filled message addressed to ` +
+        `<strong>${safeEmail}</strong> — then just click Send in your email.`,
       actionsHtml: `
-        <a href="${mailtoHref}" class="btn btn--solid">Open in Email App</a>
+        ${providerButtonsHtml}
         <button type="button" class="btn btn--outline" data-copy>Copy Message</button>
         <button type="button" class="btn btn--outline" data-edit>Edit Message</button>
       `,
       noteHtml:
-        `Or email us directly at <a href="mailto:${FALLBACK_EMAIL}">${FALLBACK_EMAIL}</a>.`,
+        `Prefer to paste it manually? Use <strong>Copy Message</strong> and send it to <a href="mailto:${safeEmail}">${safeEmail}</a>.`,
     });
+
+    statusEl.scrollIntoView({ behavior: 'smooth', block: 'center' });
 
     const copyBtn = statusEl.querySelector('[data-copy]');
     if (copyBtn) {
       copyBtn.addEventListener('click', async () => {
-        const text = buildPlainText(data);
         try {
-          await navigator.clipboard.writeText(text);
+          await navigator.clipboard.writeText(links.bodyText);
           copyBtn.textContent = 'Copied';
           copyBtn.disabled = true;
           setTimeout(() => {

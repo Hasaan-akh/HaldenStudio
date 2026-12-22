@@ -1,0 +1,131 @@
+/* ══════════════════════════════════════════════════════════════
+   HALDEN STUDIO — Approach page
+   Loaded only on approach.html. Reuses tokens & components from
+   styles.css.
+   ══════════════════════════════════════════════════════════════ */
+
+.page-hero {
+  padding-top: calc(var(--nav-h) + clamp(3rem, 6vw, 6rem));
+  padding-bottom: clamp(4rem, 7vw, 7rem);
+}
+.page-hero__grid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: clamp(2.5rem, 5vw, 4rem);
+}
+.page-hero__title {
+  font-family: var(--ff-serif);
+  font-weight: 400;
+  font-size: clamp(2.4rem, 4.5vw + 0.75rem, 5rem);
+  line-height: 1;
+  letter-spacing: -0.02em;
+  color: var(--ivory);
+  margin: 0 0 1.75rem;
+  max-width: 15ch;
+  text-wrap: balance;
+}
+.page-hero__lead {
+  font-size: clamp(1rem, 1vw + 0.7rem, 1.15rem);
+  line-height: 1.6;
+  color: var(--ivory-dim);
+  max-width: 48ch;
+  margin: 0 0 2rem;
+}
+.page-hero__cta {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.85rem;
+}
+.page-hero__media {
+  aspect-ratio: 4 / 3;
+  overflow: hidden;
+  background: var(--graphite);
+  border-radius: 2px;
+}
+.page-hero__media img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform 1.6s var(--ease-out);
+}
+.page-hero__media:hover img { transform: scale(1.04); }
+
+.stage-details {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: clamp(2rem, 3vw, 3rem);
+  margin-top: clamp(2.5rem, 5vw, 4rem);
+}
+.stage-card {
+  padding-top: 1.75rem;
+  border-top: 1px solid var(--graphite-line);
+}
+.stage-card__num {
+  font-family: var(--ff-mono);
+  font-size: 0.72rem;
+  letter-spacing: 0.16em;
+  color: var(--emerald);
+  display: block;
+  margin-bottom: 0.9rem;
+}
+.stage-card__title {
+  font-family: var(--ff-serif);
+  font-weight: 400;
+  font-size: clamp(1.45rem, 1.8vw + 0.4rem, 2rem);
+  line-height: 1.12;
+  color: var(--graphite);
+  margin: 0 0 0.75rem;
+}
+.stage-card__desc {
+  font-size: 0.96rem;
+  line-height: 1.65;
+  color: var(--graphite);
+  opacity: 0.82;
+  margin: 0 0 1.25rem;
+  max-width: 48ch;
+}
+.stage-card__list {
+  display: grid;
+  gap: 0.5rem;
+}
+.stage-card__list li {
+  position: relative;
+  padding-left: 1.1rem;
+  font-size: 0.92rem;
+  line-height: 1.5;
+  color: var(--graphite);
+  opacity: 0.86;
+}
+.stage-card__list li::before {
+  content: "";
+  position: absolute;
+  left: 0;
+  top: 0.68em;
+  width: 10px;
+  height: 1px;
+  background: var(--emerald);
+}
+
+.cta-final__actions .btn--outline-light {
+  color: var(--ivory);
+  border-color: var(--ivory);
+}
+.cta-final__actions .btn--outline-light:hover {
+  background: var(--ivory);
+  color: var(--emerald);
+}
+
+@media (min-width: 720px) {
+  .stage-details {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (min-width: 960px) {
+  .page-hero__grid {
+    grid-template-columns: 7fr 5fr;
+    align-items: center;
+    gap: clamp(3rem, 5vw, 5rem);
+  }
+  .page-hero__media { aspect-ratio: 4 / 5; }
+}

@@ -488,4 +488,12 @@ window.HALDEN_PROJECTS = {
         caption: "Portfolio — editorial gallery layout"
       },
       {
-        s
+        src: "https://images.unsplash.com/photo-1441974231531-c6227db76b6e?auto=format&fit=crop&w=1400&q=80",
+        alt: "Woodland landscape",
+        caption: "Seasonal work — natural imagery with clear enquiry flow"
+      }
+    ],
+
+    relatedProjects: ["northline-corporate", "atelier-commerce"]
+  }
+};
